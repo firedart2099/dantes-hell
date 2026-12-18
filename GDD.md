@@ -1,163 +1,157 @@
-# DANTE'S HELL — A Roleta dos Nove Círculos
+# DANTE — Documento de Design
 
-Roguelite de sobrevivência em hordas (top-down, mira automática, pixel art 16x16), inspirado livremente na *Divina Comédia* (domínio público). Feito em Godot 4, exportado para web: abre no navegador do trabalho, sem instalar nada.
+> Base: o briefing original do Luiz (diretor criativo e artista). Este GDD organiza esse briefing e soma só o que foi aprovado depois. Quando houver conflito, vale o briefing.
 
----
-
-## 1. Mundo
-
-### O Inferno virou cassino
-Há setecentos anos um poeta desceu os nove círculos e voltou para contar. Depois disso o Inferno parou de ser só castigo e virou **negócio**. Os demônios trocaram os tridentes por fichas: as almas viraram moeda, os pecados viraram apostas, e cada círculo virou um salão de jogo administrado por um **Gerente** (o chefe do círculo).
-
-Lá no alto, entre o Limbo e a saída, fica a **Mesa Zero**. É lá que o **Crupiê** gira a roleta que decide o destino de cada alma que cai. A regra é escrita na entrada de cada salão:
-
-> **A CASA SEMPRE GANHA.**
-
-### A Corte da Noite
-Em cima, no mundo dos vivos, os vampiros têm uma corte. O **Rei Lúcio** governava com uma regra só: nenhum vampiro bebe de quem não quer. O irmão dele, **Valério**, achava isso fraqueza.
-
-### Os Nove Círculos (Dante sobe do 9 ao 1)
-| Círculo | Pecado | Andar | Perigo do chão | Gerente (chefe) |
-|---|---|---|---|---|
-| 9 | Traição | Lago de gelo Cocito | gelo escorregadio | **Gélida, a Caixa** |
-| 8 | Fraude | Salão dos espelhos e cartas marcadas | ilusões, inimigos falsos | **Mão-Leve, o Trapaceiro** |
-| 7 | Violência | Rio de sangue fervente | poças de sangue (lentidão) | **Brutus, o Segurança** |
-| 6 | Heresia | Cemitério de tumbas em chamas | túmulos que cospem fogo | **A Pregadora de Cinzas** |
-| 5 | Ira | Pântano de lava (Estige) | lava (queima) | **Fúria, o Dado Vermelho** |
-| 4 | Avareza | O salão de ouro: o cassino de verdade | pilhas de moedas que desabam | **Midas Jr., o Agiota** |
-| 3 | Gula | O banquete eterno | chuva podre (lentidão) | **Banquete, o Bufê Eterno** |
-| 2 | Luxúria | A tempestade de vento rosa | ventania que empurra | **Madame Vértigo** |
-| 1 | Limbo | Castelo cinza dos que esperam | neblina (visão curta) | **Rei Lúcio, a alma do pai** (evento) |
-| 0 | — | A Mesa Zero | — | **Valério, o Crupiê** (final verdadeiro) |
+**Foco de produção:** fechar e polir o **loop principal** antes de qualquer final de história:
+matar → sugar sangue → subir de nível → escolher mutação no corpo → enfrentar novos inimigos.
 
 ---
 
-## 2. Personagens
+## 1. Identidade
 
-- **Dante.** Vampirinho de 13 anos (em anos de vampiro, 113). Nasceu com **caninos de leite**: não consegue morder nem absorver sangue. Carrega um estilingue velho e a adaga do pai. É fofo, teimoso e coitado.
-- **Virgília.** Alma de uma menina-morcego presa no Inferno, que conhece todos os atalhos. É a guia e melhor amiga de Dante (o "Virgílio" do livro). Fala muito, ri de nervoso e tem medo do escuro, mesmo morando no Inferno.
-- **O Hóspede (o Parasita).** Um verme vermelho e falante que vive no gelo do Círculo 9. Oferece a Dante o que ele não tem: a capacidade de **beber sangue**. A voz dele é gentil demais. Fala no canto da tela, em roxo.
-- **Valério.** Tio de Dante. Envenenou o Rei Lúcio, roubou a coroa e jogou a culpa em Dante. Fez um pacto com o Inferno: virou o **Crupiê** da Mesa Zero em troca do trono lá em cima.
-- **Rei Lúcio.** O pai de Dante. Está preso no Limbo como ficha de aposta de Valério.
-
----
-
-## 3. História
-
-### Prólogo (slides)
-1. Na Corte da Noite, todo vampiro nasce com presas afiadas.
-2. Dante nasceu com duas presinhas de leite. E um coração mole demais.
-3. Na noite da Lua Vermelha, o Rei Lúcio caiu envenenado.
-4. O tio Valério apontou para o menino: "Foi ele. O fraco."
-5. Sem julgamento e sem despedida, Dante foi jogado no Poço Sem Fundo.
-6. Ele caiu nove círculos, até o lago de gelo no fundo do Inferno.
-7. No gelo, uma voz: "Você está com fome, pequeno. Eu posso ajudar."
-
-### O pacto obrigatório (início de toda run)
-Dante **precisa** do Hóspede no começo: com caninos de leite ele não absorve sangue, e sem sangue não há cura. O Hóspede se instala no lugar das presas. A partir daí Dante cura sugando o sangue dos abates (cura estilo Hollow Knight: segurar o botão parado).
-
-### Os dois caminhos
-Cada giro da roleta mistura **Órgãos** (vermelhos, de Dante mesmo, crescendo) e **Mutações do Parasita** (roxas, brilhantes).
-
-- **Caminho do Parasita (fácil agora, caro depois).** As mutações dão muito poder logo de cara, então a curva de aprendizado é menor. O Hóspede fica mais falante, mais carinhoso e mais faminto. A **Fome** dele cresce a cada mutação.
-- **Caminho dos Órgãos (difícil agora, tranquilo depois).** Os órgãos são fracos no início, mas crescem a cada círculo e formam conjuntos. Quando Dante ganha as **Presas Verdadeiras** (órgão raro), ele pode arrancar o Hóspede.
-
-O caminho é decidido pelo que Dante carrega quando chega no Círculo 1: maioria de mutações ou maioria de órgãos.
-
-### Final ruim: "A Casa Sempre Ganha" (caminho do Parasita)
-No Limbo, o Hóspede já não precisa de Dante: ele **pula para Virgília**. A amiga vira chefe: **Virgília Devorada**. Ela implora entre os ataques ("DANTE, SOU EU... NÃO PARA."). Dante vence e Virgília se desfaz em fichas. Na Mesa Zero, o Hóspede sai de dentro dela, gigante, com a coroa de Valério na boca, porque Valério era só mais uma ficha dele. Ele é o chefe final: **O Hóspede, Dono da Casa**. Dante vence, mas sobe sozinho. O Rei Lúcio continua preso. A última tela: **A CASA SEMPRE GANHA.**
-
-### Final verdadeiro: "Zero" (caminho dos Órgãos)
-No Limbo, Dante arranca o Hóspede com as Presas Verdadeiras. Doeu. Virgília segura a mão dele. Ele encontra o pai como uma ficha cinza, que diz:
-
-> "Você nunca foi fraco, filho. Só nunca quis machucar ninguém."
-
-Na Mesa Zero, Dante enfrenta **Valério, o Crupiê**, em três fases: a roleta, as cartas e o verdadeiro rosto dele, de vampiro. Valério cai, a roleta para no **ZERO**, e a casa perde pela primeira vez em setecentos anos. Dante, Virgília e a alma do Rei sobem juntos.
-
-### NG+ "Mesa 2, 3, 4..."
-Depois de qualquer final, a roleta gira de novo: "A CASA NUNCA FECHA". A Mesa N traz inimigos mais fortes, novos modificadores (círculos com dois pecados), cores novas de roupa e falas novas do Hóspede. É infinito, e a dificuldade sobe aos poucos.
-
-### Por que Dante volta quando morre (metalinguagem)
-Vampiro não morre no Inferno: ele já está morto. Quando Dante cai, a Casa **desconta** ele como ficha e o devolve ao fundo da mesa, o gelo do Círculo 9. A Casa lucra com cada tentativa: as almas que você gasta na Cripta **vão para a Casa**. O lojista avisa: *"Toda vez que você paga, a casa ganha um pouco."*
-
-O Hóspede também lembra de cada morte ("DE NOVO? A GENTE JÁ FEZ ISSO 37 VEZES."), porque ele precisa de um hospedeiro vivo. A run aparece como **"APOSTA Nº 38"**. No final verdadeiro, Dante entende que as mortes eram a roleta girando, e que sair do loop é parar de apostar.
-
-### A Sala de Espera (cada morte)
-Depois de morrer, Dante acorda numa sala cinza de cassino fechado: luz fluorescente piscando e três apostadores mascarados numa mesa, o **Cão**, o **Corvo** e o **Bode**. Eles comentam a run, fazem perguntas incômodas e nunca respondem as de Dante:
-- "VOCÊ GOSTA DE MACHUCAR OS OUTROS, DANTE?"
-- "QUEM TE DISSE QUE VOCÊ FOI EXILADO?"
-- "A MORCEGUINHA SABE MAIS DO QUE DIZ."
-
-As máscaras são as três vezes em que o Rei Lúcio tentou subir antes de Dante e perdeu. Essa revelação vem aos poucos, em fragmentos.
-
-### Lore em pedaços (estilo Hollow Knight)
-- **Fichas de Memória:** colecionáveis raros nos mapas, cada um com uma frase gravada (de condenados, de demônios ou do próprio Rei). Juntas, elas contam o que aconteceu de verdade na noite da Lua Vermelha.
-- O cenário conta a história: estátuas de vampiros quebradas no Limbo, mesas de jogo abandonadas, placas de "A CASA SEMPRE GANHA" riscadas por alguém que tentou fugir.
-- Ninguém explica tudo. O jogador monta.
+- **Gênero:** bullet hell / survivor-like top-down 2D **infinito** (o vício e a escala de poder de *Vampire Survivors* e *20 Minutes Till Dawn*), com um **motor de sinergias estilo Balatro** dentro do corpo de Dante.
+- **Visual:** pixel art fofinha contra terror visceral e muito sangue. Em momentos-chave (game over, morte de chefe), um **close hiper-realista grotesco** congela a tela por 1 segundo, como os close-ups bizarros do Bob Esponja. Só nesses momentos, para não cansar.
+- **Arte final:** feita pelo Luiz. Os sprites gerados por código no repositório são placeholders.
+- **Engine:** Godot 4, exportando também para web (dá para jogar no navegador).
 
 ---
 
-## 4. Sistemas
+## 2. História (vingança: *Hamlet* + *O Conde de Monte Cristo*)
 
-### Combate
-- **Duas armas:** um slot **Corpo a corpo** (adaga, katana, foice, garras) e um slot **Longo Alcance** (estilingue, arco, besta, bumerangue). Ambas atacam sozinhas, com mira automática.
-- **Armas pesadas** ocupam os dois slots (montante, machado de guerra), e as **katanas duplas** são dois corpo a corpo.
-- **Munições** para a arma de longo alcance: Pedra, Brasa (queima), Gelo (deixa lento), Veneno (dano contínuo), Osso (perfura), Sangue (cura a barra de sangue) e Dado (dano aleatório de 1 a 6x).
-- **Virar morcego:** dash com SHIFT. Dante vira morcego, fica invulnerável e rápido por meio segundo. Tem recarga.
-- **Cura:** segurar ESPAÇO parado, gastando sangue.
+- **Dante** é o príncipe herdeiro dos vampiros, mas ainda é criança: só tem **presas de leite** e não consegue sugar sangue direito.
+- **O Tio** (nome a definir; sugestão: **Cláudio**, como em *Hamlet*) usurpa o trono, mata os pais de Dante e joga o menino no fundo do Inferno para morrer.
+- Para sobreviver, Dante faz um pacto com um **Demônio Parasita**, que vive dentro dele e funciona como o seu estômago. É o parasita que suga o sangue que as presas de leite não conseguem.
 
-### Cassino e dopamina
-- **Roleta** a cada nível (fichas de XP): 8 fatias entre Órgãos, Mutações e **JACKPOT** (3 prêmios).
-- **Combo** de abates: multiplica as fichas e solta avisos (COMBO X25!). O som das moedas sobe de tom em sequência.
-- **Ficha de Ouro** dos chefes e elites: giro extra com 2 jackpots.
-- **Caça-níquel** entre os círculos, na loja: gastar moedas para tentar 3 iguais.
-- Hitstop, tremida de tela, números de dano, crítico amarelo e flash.
+### Regra da imortalidade (lore + gameplay)
+- **Demônios não morrem no Inferno.** Esse é o motivo diegético do respawn infinito: o parasita reconstrói o corpo de Dante a cada morte.
+- **Vampiros são imortais no Overworld.**
 
-### Órgãos e a tela do corpo
-A tela **"Dentro de Dante"** mostra a silhueta do corpinho por dentro, com os encaixes: Coração, Pulmões, Estômago, Fígado, Olhos, Presas e Asas. Cada órgão ou mutação **muda a aparência** de Dante, estilo Isaac: olho extra, chifres, asas, cauda, veias roxas.
+### Campanha futura e as duas rotas
+Dante arrasta o Tio para o Inferno e depois escolhe:
+- **Rota Vampiresca:** rejeitar as mutações e contar com os aliados **Horácio** e **Ofélia**. Dante arranca o parasita no Overworld e desperta as **presas reais**. É mais difícil no começo e mais tranquila quando você domina o jogo.
+- **Rota do Demônio:** abraçar as mutações. Dante enfrenta **Horácio** e **Ofélia** no Inferno, e eles arriscam a própria imortalidade para tentar salvá-lo. É mais fácil no começo, e o preço vem no fim.
 
-### Progressão (roguelite)
-- **Almas** no fim da run: compram melhorias permanentes, armas e munições na **Cripta** (menu).
-- **Espelho** (personalização): cor da capa, do cabelo e dos olhos, tatuagens (morcego, caveira, rosa, dado) e acessórios (cartola, coroa de papel, cachecol). É só estética.
-- **Loja entre círculos:** gasta as moedas da run em cura, sangue, giro extra, munição e upgrade de arma.
-
-### Sem chefe roubado do nada
-- A dificuldade sobe de forma contínua, sem salto de poder.
-- Todo ataque perigoso tem aviso: círculo vermelho no chão, linha de investida e brilho antes do tiro.
-- O dano de contato é sempre de 1 coração, com invencibilidade depois do golpe.
-- As hordas são anunciadas ("UMA HORDA SE APROXIMA") e vêm de longe.
-
-### Sangue é vida
-- Dante **precisa de sangue para sobreviver**. A barra de sangue drena com o tempo e enche com os abates (via Hóspede). Se zerar, vem a **FOME**: ele perde 1 coração a cada poucos segundos.
-- O mesmo sangue paga a cura (segurar ESPAÇO). Então é preciso escolher entre curar agora e guardar para não passar fome.
-
-### Mapa
-- Mapa procedural por círculo, com **mar e lagos de lava** procedurais (já existe na versão de casa), obstáculos e decoração do tema.
-- **Inimigos de lava** emergem dos lagos, cospem projéteis (com aviso antes) e mergulham de volta.
-- Andares temáticos: gelo (escorrega), fogo e lava (queima), sangue (lentidão).
-
-### Corpo e mira
-- Dante tem **ragdoll**: o bracinho é separado e **gira com o mouse** (versão de casa). Modo padrão: mira no mouse. Opção nas configurações: mira automática.
-
-### Menus e telas
-- Menu principal: JOGAR, CRIPTA, ESPELHO, HISTÓRIA, CONFIGURAÇÕES, SAIR.
-- **Configurações:** volume da música, volume dos efeitos, tela cheia, tremida de tela, números de dano, tipo de mira.
-- Toda tela secundária tem um **X no canto** (clicável) para fechar.
-- Tudo em pixel art, com fundo animado (brasas caindo, silhueta dos círculos e a roleta gigante girando atrás do título).
-
-### Espelho (personalização)
-Capa, cabelo, olhos, roupa, tatuagens e acessórios. Itens desbloqueados com almas e com os finais.
-
-### Jogar no trabalho
-- Roda no navegador (GitHub Pages).
-- **ESC** pausa e **M** tira o som.
-- **TAB** abre a "planilha": pausa, tira o som e mostra uma tela cinza de relatório.
+### NG+ infinito de verdade
+Nenhum monstro imortal aparece para encerrar a run aos 30 minutos. O jogo escala de forma orgânica até o jogador morrer: no Overworld na Rota Vampiresca, no Inferno na Rota do Demônio.
 
 ---
 
-## 5. Roteiro de construção
-- **v0.1 (agora):** menu, prólogo, Dante, adaga e estilingue, morcego, cura com o Hóspede, roleta com Órgãos, Mutações e Jackpot, tela "Dentro de Dante", power-ups, hordas, Círculos 9 a 7 com chefes, loja entre círculos, Cripta com almas, publicação web.
-- **v0.2:** troca de armas (katana, arco, pesadas, katanas duplas), munições, perigos de chão (gelo, lava).
-- **v0.3:** Círculos 6 a 1 e todos os gerentes, Virgília em campo.
-- **v0.4:** os dois finais, Valério em 3 fases, chefe Virgília, NG+.
-- **v0.5:** Espelho (personalização), caça-níquel, música por círculo.
+## 3. Pilares obrigatórios
+
+### 3.1 Diegese total (sem UI genérica)
+- **Proibido** upgrade invisível de matemática pura ("+10% de dano").
+- Upgrades são **mutações físicas e mecânicas** no corpo do parasita (Slots de Anatomia) ou **equipamentos físicos**.
+- Os números do motor de sinergia aparecem **no mundo**: saem da boca do parasita, o sangue escorre na barra e o multiplicador estala em cima do Dante. Nada de painel de planilha.
+
+### 3.2 Inimigos por mecânica (nunca reskin)
+Proibido inimigo que só muda de cor ou ganha mais HP. Todo inimigo novo muda o controle de espaço da arena.
+
+### 3.3 Vida visceral, mas legível
+- **Objetivo:** feedback progressivo de 100% a 0%: respiração ofegante, dessaturação, vinheta fechando, batimento cardíaco, veias pretas do parasita pulsando na tela, *low-pass* no áudio, tinnitus, cambalear e visão de túnel.
+- **Regra de legibilidade:** num bullet hell o jogador precisa saber na hora quanto falta para morrer. Por isso há também um indicador **dentro do mundo** que dá para ler num relance (o corpo de Dante rachando em estágios ou a barra do parasita). Ele não pode ser só atmosfera.
+
+---
+
+## 4. Estrutura do mundo
+
+Dimensões empilhadas (estilo Minecraft): **7 Níveis do Inferno + Nível 8 (Overworld)**.
+
+Cada nível tem:
+- 1 **paleta de cor mestre**
+- **3 biomas** (variações da paleta)
+- **3 inimigos mecânicos por bioma**
+- 1 **dungeon/arena especial**
+- 1 **chefe temático de bullet hell**. Ao derrotá-lo, o parasita devora o núcleo do chefe e **arremessa Dante para o andar de cima**.
+
+**Sugestão de tema (a aprovar):** os 7 níveis como os **7 pecados capitais**. A Avareza seria o **cassino do Inferno**, onde vive o tema de cassino e roleta.
+
+| Nível | Pecado (sugestão) | Paleta mestre |
+|---|---|---|
+| 1 | Ira: **obsidiana e lava** (já existe) | preto, laranja e vermelho |
+| 2 | Gula | verde podre e carne |
+| 3 | Avareza: o cassino | ouro e feltro verde |
+| 4 | Preguiça | cinza, névoa e pântano |
+| 5 | Inveja | verde-veneno e espelhos |
+| 6 | Luxúria | rosa e vento |
+| 7 | Soberba: o trono do Tio no Inferno | branco, ouro e gelo |
+| 8 | **Overworld** | a noite dos vampiros |
+
+> **Regra de produção:** fechar o Nível 1 inteiro (3 biomas, 9 inimigos, dungeon e chefe) antes de desenhar o Nível 2.
+
+### Nível 1: Lava (bestiário inicial)
+- **Zumbi de fogo** (já existe): enxame básico, com repulsão entre si.
+- **Mergulhador:** fica submerso e invulnerável na lava e emerge com um bote rápido perto do jogador. Antes do bote, a lava borbulha como aviso.
+- **Cuspidor:** sai da lava e cospe projéteis em arco (com sombra no chão mostrando onde cai), depois mergulha de volta.
+- **Paredão:** escudo frontal. Só toma dano pelas costas, e o dash serve para contornar.
+- **Armadilheiro:** espalha poças que travam o dash.
+
+---
+
+## 5. Jogador (já implementado em `player.gd`)
+
+- Movimento livre com WASD e mira independente no mouse.
+- **Estilingue/bodoque (clique esquerdo):** arco de gravidade falsa (eixo Z), recuo visual, deformação elástica e checagem anti-perfuração.
+- **Dash:** movimento rápido com *i-frames*. Mirando num inimigo, causa dano.
+- **Sucção do Parasita (clique direito segurado):** puxa pedaços de corpos desmembrados para a boca do Dante, cura vida e enche a barra do parasita. Soltar devolve o controle em 0 ms.
+- **Game feel já presente:** hit flash, flinch, hitstop (0,065 s), knockback pesado, partículas de sangue e shader de líquido (slosh) na barra do parasita.
+
+---
+
+## 6. Motor de sinergia (o "Balatro" do Dante)
+
+A mecânica vem do Balatro: pontuação multiplicativa e regras que mudam. A cara é toda do Dante: nada de baralho ou coringa.
+
+### Sangue × Fome
+- Cada sucção rende **Sangue** (base, um por pedaço sugado) **× Fome** (o multiplicador).
+- O resultado enche a barra do parasita. Barra cheia dispara o **level up** (o jogo pausa e abre o Açougue).
+- O número explode na tela de forma física (seção 3.1).
+
+### Slots de Anatomia (os "coringas")
+- O corpo tem slots: **Olhos, Boca, Coração, Veias, Estômago, Garras/Mãos, Pele**.
+- Cada órgão **muda uma regra**, sem dar porcentagem.
+- Os órgãos **disparam em ordem** dentro do corpo (olhos → coração → veias → estômago), e alguns reagem ao vizinho. Trocar a ordem muda a build.
+- O número de slots é **limitado**, e é isso que força escolhas.
+
+Exemplos de órgãos:
+| Órgão | Slot | Regra |
+|---|---|---|
+| Olho Extra | Olhos | A cada 3º tiro do estilingue, a Fome dobra até a próxima sucção. |
+| Estômago Duplo | Estômago | Cada pedaço sugado conta duas vezes. |
+| Veia Negra | Veias | +1 de Fome por mancha de sangue no chão perto do Dante. Recompensa lutar sempre no mesmo lugar. |
+| Coração de Mergulhador | Coração | O dash dentro da lava não queima e soma Fome. |
+| Língua de Sapo | Boca | A sucção alcança o dobro da distância, mas só puxa um pedaço por vez. |
+| Pedra-Rim | Estômago | O estilingue atira o que o parasita engoliu (pedaços de inimigo com o efeito do inimigo). |
+| **Estômago-Roleta** (raro) | Estômago | Cada sucção gira um multiplicador aleatório (x0, x1, x2, x5 ou x20). É a homenagem ao cassino. |
+| Olho do Parasita | Olhos | O estilingue persegue o alvo. A cada uso, o parasita ganha voz (Rota do Demônio). |
+
+### Órgão ou mutação (as rotas no gameplay)
+- **Mutações do parasita:** fortes agora, com regras simples. Puxam para a Rota do Demônio.
+- **Órgãos vampíricos:** fracos no começo, crescem a cada nível e têm sinergias mais profundas. Puxam para a Rota Vampiresca.
+
+### O Açougue (loja diegética)
+- Uma `CanvasLayer` com `Process Mode = Always`, aberta pelo sinal `level_up` com o jogo pausado.
+- É a tela **"Dentro de Dante"**: o corpo aberto mostrando os slots, e o parasita oferecendo os órgãos.
+- Ações: escolher um entre 3 órgãos, **trocar de slot ou de ordem**, **vender** (o parasita come o órgão e devolve sangue) e **re-oferta** (custa sangue).
+- Equipamentos físicos (munições e acessórios do estilingue) aparecem como itens limpos, não como órgãos.
+
+---
+
+## 7. Ideias aprovadas para depois (fora do loop principal)
+
+- **Subida em plataforma (experimento):** entre um nível e outro, quando o parasita arremessa Dante para cima, 1 a 2 minutos de plataforma vertical fugindo da lava que sobe. Fazer só **um protótipo** depois que o loop estiver fechado. Se for divertido, vale considerar o Overworld em visão lateral.
+- **Sala de Espera (estilo Hotline Miami):** a cada morte, enquanto o parasita reconstrói o corpo, Dante fica numa sala estranha com figuras mascaradas que comentam a run e fazem perguntas incômodas.
+- **Lore em fragmentos (estilo Hollow Knight):** objetos raros nos mapas com frases gravadas que, juntas, contam a noite em que os pais morreram.
+- **Personalização (Espelho):** capa, cabelo, olhos, tatuagens e acessórios por troca de paleta e pixels sobrepostos. Só estética, desbloqueada por progresso e pelas rotas.
+- **Jogar no trabalho:** versão web (GitHub Pages), ESC pausa, M tira o som.
+
+---
+
+## 8. Próximos passos (do briefing)
+
+1. **Level up + Açougue:** a barra do parasita cheia emite `level_up`, pausa o jogo (`get_tree().paused = true`), zera a barra e abre a `CanvasLayer` do Açougue.
+2. **Arquitetura de upgrades:** `PlayerStats.gd` (ou equivalente) e os Slots de Anatomia, com órgãos que **mudam comportamento** do estilingue, do dash e do parasita, disparam em ordem e suportam troca e sinergia.
+3. **Bestiário de lava:** o **Mergulhador** primeiro, misturado ao spawner atual.
+
+### Estado do repositório
+- `modulos/roleta.gd`, `modulos/corpo.gd` e `modulos/tela_corpo.gd` são o protótipo desse fluxo: pausa, CanvasLayer em modo Always e a tela do corpo. Eles precisam ser **refeitos** para seguir este GDD: Açougue no lugar da roleta, órgãos com regras no lugar de porcentagem, ordem de disparo e Sangue × Fome.
+- Para ligar tudo no `player.gd` e no spawner, falta o **projeto de casa** no repositório.
