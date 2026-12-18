@@ -1,208 +1,212 @@
-# DANTE — A História
+# DANTE — A História (v2)
 
-> Construída em cima do briefing original (Hamlet + Monte Cristo, parasita, duas rotas, Horácio e Ofélia). Nomes aprovados em 2026-12-18.
+> Base: o briefing original (Hamlet + Monte Cristo, o Hóspede, duas rotas, Horácio e Ofélia). Esta versão junta tudo o que foi aprovado e corta o resto (veja "O que ficou de fora").
+
+## O tema, numa frase
+
+> **O preço de ficar forte, e quem paga.**
+
+Tudo na história serve a essa frase. Se uma ideia não serve, ela sai.
 
 ---
 
-## A regra que sustenta tudo
+## 1. Onde a história acontece (e onde não acontece)
 
+O jogador passa 95% do tempo desviando de hordas. **A história mora nos momentos sem gameplay.** Durante o combate, no máximo uma fala curta do Hóspede, sem pausar nada.
+
+| Momento | O que conta | Duração |
+|---|---|---|
+| **Prólogo** (Novo Jogo, uma vez) | A queda e o pacto | ~1 min, pulável |
+| **Açougue** (cada level up) | O Hóspede comenta a escolha. Cada órgão tem uma descrição com lore (estilo amuletos do Hollow Knight). E aparece **"O que você comeu"**: uma frase das memórias que a sucção engoliu desde o último level up (*"mãe?"*, *"tá frio"*, *"eu só queria subir"*). | o tempo que o jogador quiser |
+| **Morte de chefe** | Close grotesco de 1 s e uma **memória roubada** do passado de Cláudio (5 a 10 s, em pixel art) | ~10 s |
+| **Subida entre níveis** (o Hóspede arremessa Dante para cima) | A cena principal do nível: Horácio, Ofélia, revelações | 20 a 40 s |
+| **Morte e respawn** | O som de costura. O Hóspede comenta e conta as mortes. | 3 s |
+| **Fragmentos** (achados no mapa e lidos no Açougue) | Páginas do diário de Cláudio, inscrições do Dízimo, cartas da Rainha | opcional |
+
+**O jogo lembra (a lição do Undertale).** O Hóspede lembra de cada morte, de cada rota terminada e de cada NG+. Recomeçar não apaga o que você fez.
+
+---
+
+## 2. O mundo
+
+### A regra da imortalidade
 > **Demônios não morrem no Inferno. Vampiros não morrem no Overworld.**
 
-Todo o resto sai dessa simetria:
-- **Vampiro no Inferno é mortal.** Por isso o Tio jogou Dante lá: não era exílio, era execução.
-- **Demônio no Overworld é mortal.** Por isso nenhum demônio sobe sem um corpo que o carregue.
-- **Dante sobrevive no Inferno porque virou meio demônio.** O parasita dentro dele reconstrói o corpo a cada morte. É o respawn.
-- **Para matar o Tio, Dante precisa arrastá-lo para o Inferno**, o único lugar onde um vampiro morre.
-- **Horácio e Ofélia** descem para salvar Dante sabendo que, lá embaixo, eles também morrem de verdade.
+A regra é simétrica porque **os primeiros vampiros eram demônios que fugiram do Inferno** e roubaram a imortalidade lá de cima. O Inferno nunca perdoou. A cada cem anos ele sobe numa **Maré**, querendo os filhos de volta. A Corte da Noite existe para guardar o **Poço** e segurar essa Maré.
+
+Consequências:
+- Vampiro no Inferno é mortal. Demônio no Overworld é mortal.
+- Um demônio só sobe dentro de um corpo que o carregue.
+- Dante sobrevive no Inferno porque virou meio demônio. O Hóspede reconstrói o corpo dele a cada morte, e é isso o respawn.
+
+### O Dízimo (o segredo do jogo)
+Por séculos, a Corte acalmou a Maré **jogando no Poço os filhos da realeza que nasciam com presas de leite**: os "fracos". Ninguém fala disso. O Dízimo foi abolido uma geração atrás, e desde então a Maré cresce.
+
+No fundo do Poço, no gelo, estão **as crianças do Dízimo**, congeladas. Pelo contrapasso, elas estão na zona dos traidores da família: ali, a prova é a traição das famílias que as jogaram.
+
+### O contrapasso (regra de level design)
+Como na *Divina Comédia*, cada nível pune do jeito do seu pecado. **Os inimigos e o chão de cada nível saem dessa punição**, o que reforça o pilar "inimigos por mecânica".
+
+| Nível | Pecado | Punição (vira mecânica) | Príncipe Demônio |
+|---|---|---|---|
+| 0 | **Caína** (traição à família) | Lago congelado. Tutorial e prólogo. | (o Hóspede vive aqui) |
+| 1 | Ira | Os condenados brigam entre si para sempre. Os inimigos também se atacam. | **Satã, o Ferreiro de Brasa** |
+| 2 | Gula | Chuva podre. Parte dos pedaços de corpo está estragada e sugar isso faz mal. | **Belzebu, a Mesa Posta** |
+| 3 | Avareza | Condenados empurram sacos de ouro gigantes, que rolam e esmagam. É o cassino do Inferno. | **Mamom, o Crupiê** |
+| 4 | Preguiça | Afundados na lama do Estige. O **Mergulhador** vive aqui. | **Belfegor, o Que Dorme** |
+| 5 | Inveja | Olhos costurados. Os inimigos são cegos e caçam pelo som: cada tiro te denuncia. | **O Primeiro** (veja abaixo) |
+| 6 | Luxúria | A tempestade eterna que arrasta. | **Asmodeu, a Canção** |
+| 7 | Soberba | Os condenados carregam pedras enormes. São lentos e blindados, e caem se a pedra quebrar. | **Lúcifer, o Guardião do Pacto** |
+| 8 | **Overworld** | A Corte da Noite | Os três aliados de Cláudio, e Cláudio |
 
 ---
 
-## Personagens
+## 3. Personagens
 
-**Dante.** Príncipe herdeiro dos vampiros, ainda criança. Tem presas de leite, não consegue sugar sangue e tem medo de escuro (de vergonha, não conta pra ninguém). Carrega o estilingue que o pai fez para ele com um galho da árvore do castelo. É gentil, teimoso e não sabe ainda que é capaz de odiar. **Falha:** vergonha de ser fraco, que vira sede de poder e de vingança (veja "Dante: o arco do herói").
+**Dante.** Príncipe herdeiro dos vampiros, ainda criança, com presas de leite. Gentil e teimoso. Carrega o estilingue que o pai talhou com um galho da árvore do castelo.
+- **Falha:** vergonha de ser fraco, que no Inferno vira ódio e sede de poder.
+- **A falha está nas mãos do jogador:** as mutações do Hóspede são mais fáceis. Toda vez que o jogador escolhe o poder rápido, sente a tentação de Dante.
 
-**Rei Aurélio e Rainha Selene.** Governavam a Corte da Noite com uma regra: *nenhum vampiro bebe de quem não quer*. O Rei ensinou Dante a atirar com o estilingue. A Rainha cantava para ele dormir no caixão.
+**O Hóspede.** O demônio parasita. Dante o chama de "Estômago". É o **Dutch** do jogo (*Red Dead Redemption 2*): nos primeiros níveis ele está **certo**, salva, ensina e protege, e o jogador gosta dele. A podridão vem devagar. Ele já morou num menino antes: em **Cláudio**.
 
-**Cláudio, o Tio.** Irmão mais novo do Rei. Elegante, paciente e sempre três passos na frente. É o vilão do jogo e acredita, com motivo, que é o herói (veja a seção "Cláudio" abaixo).
+**Rei Aurélio e Rainha Selene.** Os pais de Dante. Aurélio aboliu o Dízimo assim que foi coroado e criou a regra *nenhum vampiro bebe de quem não quer*. É um bom rei com um silêncio monstruoso: viu o próprio irmão ser jogado no Poço quando era menino, e nunca disse nada, nunca pediu desculpas. Selene cantava para Dante dormir no caixão. A canção dela é importante.
 
-**O Hóspede (o Parasita).** Dante o chama de "Estômago". Um demônio faminto que acha que foi traído por Cláudio e que está usando Dante por conta própria. Não sabe que **Cláudio o escolheu justamente por essa fome**. O Hóspede quer vingança e **sair do Inferno**. Dante é o veículo perfeito. Fala com voz doce, chama Dante de "pequeno" e é o único que nunca o abandona. É mentor, mãe substituta e predador, tudo ao mesmo tempo (o Abade Faria de *Monte Cristo*, só que ao contrário).
+**Cláudio, o Tio.** O vilão. Veja a seção 4.
 
-**Horácio.** Velho guarda-costas e mordomo do castelo, que criou Dante quando os pais estavam ocupados demais reinando. Silencioso, leal e com uma cicatriz de estaca no peito. Foi o único que não acreditou na versão do Tio.
+**Horácio.** Velho guarda-costas e mordomo que criou Dante. Silencioso, leal, com uma cicatriz de estaca no peito. É o Steve Rogers da história: ele não muda, o mundo muda em volta dele.
 
-**Ofélia.** Filha de Horácio e melhor amiga de Dante desde que os dois tinham presas de leite. Corajosa, debochada e boa de mira (foi ela quem ensinou Dante a acertar morcegos com o estilingue). Na Rota do Demônio, ela é o coração partido do jogo.
-
----
-
-## Dante: o arco do herói
-
-> Modelos: Thorfinn (*Vinland Saga*), pela vingança que é tirada dele e pelo vazio que vem depois, e Tony Stark, pela primeira fala que vira a última. Um bom herói tem uma falha real e a supera pagando caro.
-
-**A falha.** Dante tem vergonha de ser fraco. Ele aceitaria qualquer poder para nunca mais ficar embaixo da mesa vendo alguém que ama morrer. No Inferno, essa vergonha vira **ódio**, e o ódio vira o motor da subida.
-
-**A falha está nas mãos do jogador.** As mutações do Hóspede são mais fáceis e mais fortes no começo. Toda vez que o jogador escolhe o poder rápido, ele sente a mesma tentação de Dante. A Rota do Demônio não é um "final ruim" sorteado: é **o herói falhando no próprio arco**, junto com quem está jogando.
-
-**O que quebra a cada nível:**
-| Nível | O que muda em Dante |
-|---|---|
-| Prólogo | Um menino gentil que tem vergonha das presas de leite. O pai diz: *"As melhores coisas demoram."* |
-| 1. Ira | Ele mata pela primeira vez e gosta. O Hóspede: *"Gostoso, né?"* |
-| 2. Gula | Ele come o que não deveria e perde um pedaço da inocência. |
-| 3. Avareza | Descobre que os pais são fichas. A vingança vira propósito: *"Eu vou matar ele."* |
-| 4. Preguiça | Quer desistir. Horácio o carrega no colo. É a primeira vez que ele aceita ajuda. |
-| 5. Inveja | Vê o Dante adulto que ele poderia ser e quer aquilo. Ofélia sente medo dele, só por um segundo, e ele percebe. É a primeira rachadura. |
-| 6. Luxúria | Segue a voz da mãe até uma armadilha. Ofélia o salva cantando, e ele lembra que amor também é força. |
-| 7. Soberba | Descobre que a subida inteira foi o plano de Cláudio. **A vingança é tirada dele**, como o Askeladd foi tirado do Thorfinn. Fica vazio. |
-| 8. Overworld | Para não sentir o vazio, vira o Conde de Monte Cristo: frio, manipulador, parecido com o tio. No baile, entende que matar Cláudio é exatamente o que Cláudio quer. |
-
-**A superação (Rota Vampiresca).** O "eu não tenho inimigos" de Dante é a frase do pai, enfim entendida: *nenhum vampiro bebe de quem não quer*. Não é sobre não ter força, é sobre não deixar a força decidir por você. Ele paga três preços:
-1. **Arranca o Hóspede**, o único que nunca o abandonou e que, do jeito dele, o amava.
-2. **Abre mão da vingança** e deixa Cláudio vivo.
-3. **Carrega a culpa** de tudo o que fez subindo, como o Thorfinn na fazenda, e passa a vigiar o Poço para que nenhuma criança caia nele de novo.
-
-**Primeira fala, última fala.** O jogo abre com o Rei Aurélio ensinando Dante a atirar com o estilingue: *"As melhores coisas demoram."* A última cena da Rota Vampiresca é Dante, já com presas de verdade, ensinando um vampirinho de presas de leite a atirar com o mesmo estilingue, e dizendo a mesma frase.
-
-**Os outros arcos, por contraste:**
-- **Horácio** é o Steve Rogers: ele não muda, quem muda é o mundo em volta dele. É a régua moral fixa da história.
-- **Ofélia** é a consciência de Dante: ela percebe cada passo dele em direção ao tio antes que ele mesmo perceba.
-- **Cláudio** é o Dante que não superou a falha (o Destino para o Thorfinn): a mesma ferida e a escolha oposta.
+**Ofélia.** Filha de Horácio, melhor amiga de Dante, boa de mira e debochada. É a consciência dele: percebe cada passo de Dante em direção ao tio antes do próprio Dante.
 
 ---
 
-## Cláudio: o vilão que tem razão
+## 4. Cláudio, o vilão que tem razão
 
-> Modelo: Ozymandias (*Watchmen*). Motivo bom, plano melhor, e quando o herói chega o plano já foi executado.
+**A ferida.** Cláudio nasceu com presas de leite. Aos oito anos, **o próprio pai o jogou no Poço** como Dízimo. Aurélio, o irmão mais velho e favorito, assistiu e não disse nada. No gelo, o Hóspede o encontrou. Cláudio subiu os sete níveis, o único que já conseguiu. Na beira do Poço, **arrancou o Hóspede e o jogou de volta lá embaixo**, porque no Inferno ele não morre. As presas reais dele cresceram. Ao soltar o Hóspede no escuro, disse: *"Me desculpa. Alguém tem que ser forte."*
 
-**A ferida.** A Corte da Noite existe para uma coisa que os vivos esqueceram: guardar o **Poço**. A cada cem anos, o Inferno sobe numa **Maré** de demônios, e os vampiros são a muralha entre ele e o mundo. Na última Maré, Cláudio era jovem e estava na muralha com a esposa, **Lívia**. Os vampiros estavam fracos, porque a regra do Rei Aurélio (*nenhum vampiro bebe de quem não quer*) os deixava famintos. Cláudio pediu ao irmão para liberar a caça só por uma noite. Aurélio disse não. Lívia morreu nos braços de Cláudio, na muralha.
+Ele voltou para a Corte. Ninguém perguntou nada. Aurélio o abraçou e nunca tocou no assunto.
 
-**A crença.** *"A bondade do meu irmão vai matar todo mundo. Vampiros e vivos."*
+**A crença.** Quando Aurélio aboliu o Dízimo, a Maré começou a crescer. Cláudio avisou e não foi ouvido.
+> *"A bondade do meu irmão vai matar todo mundo. E ele nem pagou por ela: quem pagou fui eu."*
 
-**Ele tem um pouco de razão.** A muralha está mesmo caindo. A próxima Maré vem aí e a Corte não aguenta outra. A regra de Aurélio é bonita e custou vidas de verdade. O jogo nunca diz que ele está errado sobre isso. O erro é o método.
+**Ele tem razão em parte.** A muralha está caindo. A bondade de Aurélio é real, e o silêncio dele também.
 
-**O plano (já executado quando o jogo começa).** Cláudio estudou o Inferno por cem anos e descobriu que a Maré tem dono: os **sete Príncipes Demônios**. Se os sete núcleos forem devorados, o Inferno fica sem dono e a Maré acaba para sempre. Nenhum vampiro sobrevive lá embaixo para fazer isso, mas um **meio-demônio de sangue real** sobreviveria.
-1. Ele procurou o demônio mais faminto do Inferno, o Hóspede, e deixou que ele acreditasse ter sido traído.
-2. Envenenou o irmão, porque Aurélio jamais aceitaria sacrificar o filho.
-3. Jogou Dante no Poço sabendo que o Hóspede o encontraria.
-4. Esperou. Cada chefe que Dante derrota é **um passo do plano de Cláudio**.
-5. **O seguro.** Antes de tudo, Cláudio fez Lúcifer assinar uma cláusula: quando os sete morrerem, a **coleira do Inferno** passa para o coração dele. Enquanto Cláudio viver, o Inferno fica fechado. **Se ele morrer, o Inferno sobe.** Ele não planejou morrer: planejou ser **impossível de matar sem acabar o mundo**.
-6. **A aposta.** Os sete núcleos ficam dentro do Hóspede, dentro de Dante. Cláudio aposta na falha do sobrinho: um menino que tem vergonha de ser fraco **nunca** vai abrir mão desse poder. Enquanto Dante carregar os núcleos, Cláudio está protegido.
+**O plano (já executado quando o jogo começa).** A Maré tem dono: os sete Príncipes Demônios. Se os sete núcleos forem devorados, o Inferno fica sem dono. Só um meio-demônio de sangue real sobrevive lá embaixo para fazer isso.
+1. Cláudio desceu até a beira do Poço e fez Lúcifer assinar uma cláusula: **quando os sete morrerem, a coleira do Inferno passa para o coração dele.** Enquanto Cláudio viver, o Inferno fica fechado. Se ele morrer, o Inferno sobe. O preço que Lúcifer cobrou: **as almas do rei e da rainha.**
+2. Envenenou Aurélio e Selene na Noite da Lua Vermelha.
+3. Jogou Dante no Poço, exatamente onde sabia que o Hóspede esperava.
+4. **A aposta:** os sete núcleos ficam dentro do Hóspede, dentro de Dante. Um menino que tem vergonha de ser fraco nunca vai abrir mão desse poder. Enquanto Dante carregar os núcleos, Cláudio está protegido.
 
-**Ele é o espelho de Dante.** Os dois perderam a família por causa da escolha de outra pessoa. Os dois eram "o fraco" da família: Cláudio também nasceu com presas de leite e precisou ficar forte a qualquer custo. A Rota do Demônio é Dante virando Cláudio.
+**O espelho.** Cláudio fez a "rota certa" quando era criança: arrancou o parasita e ganhou presas de verdade. Mesmo assim virou o vilão. **Arrancar o Hóspede não basta, o que importa é a escolha depois.**
 
-**O que custa para ele.** Ele amava o irmão. Ainda guarda a faca com que Aurélio talhou o estilingue de Dante. E sabe que a coleira o prende ao trono para sempre: ele nunca mais vai poder descansar, nem morrer. Na beira do Poço, antes de soltar o sobrinho, ele sussurra uma frase que o jogador só entende no fim: *"Me desculpa. Alguém tem que ser forte."*
-
-**Teste da frase única:** *"Se os vampiros não ficarem fortes, o Inferno engole o mundo, e a bondade do meu irmão ia deixar isso acontecer."* Dá para concordar em parte. Passa.
-
-### Como o jogo mostra, sem contar
-- **Memórias roubadas** nos núcleos dos chefes, uma por nível, montam a história de Cláudio aos poucos: a Maré, a muralha, Lívia, o "não" do Rei, os cem anos de estudo e o pacto. O jogador começa odiando Cláudio e termina entendendo.
-- **Páginas do diário** de Cláudio como fragmentos colecionáveis, escritas para Lívia.
-- **Ele vence:** o trono, o veneno, o exílio e cada passo da subida de Dante já eram dele. No Overworld, ele deixa Dante derrubar os três aliados de propósito: *"Eles sabiam demais. Obrigado por limpar a mesa."*
+**Teste da frase única:** *"Se os vampiros não ficarem fortes, o Inferno engole o mundo, e alguém tem que pagar por isso."* Dá para concordar em parte.
 
 ---
 
-## Prólogo: A Noite da Lua Vermelha
+## 5. A subida, nível a nível
 
-1. Na Corte da Noite, todo vampiro nasce com presas afiadas. Dante nasceu com presas de leite.
-2. "Elas crescem", dizia o Rei. "As melhores coisas demoram."
-3. Na noite da Lua Vermelha, o Tio serviu o vinho. O Rei bebeu. A Rainha bebeu.
-4. Dante viu tudo de baixo da mesa. Viu o Tio sorrir.
-5. "Pobre menino", disse o Tio, levantando Dante pela gola. "Tão fraco. Não sobreviveria um dia sem os pais."
-6. Ele abriu o Poço. O calor subiu como um bafo.
-7. "Lá embaixo vampiros morrem, sabia?" A voz dele tremeu. Só um pouco. "Me desculpa. Alguém tem que ser forte."
-8. Dante caiu.
-9. *(close grotesco: o rosto do Tio, hiper-realista, sorrindo de cima do poço)*
+Cada linha diz **onde** a história acontece. "Subida" é a cena entre níveis e "Memória" é o que aparece na morte do chefe.
 
-### No fundo
-Dante acorda na obsidiana, com a pele já começando a rachar e fumegar. Vampiro no Inferno morre devagar. Uma voz vem de dentro do chão:
+### Prólogo: a Noite da Lua Vermelha
+1. O Rei Aurélio ensina Dante a atirar com o estilingue: *"As melhores coisas demoram."*
+2. O banquete. Cláudio serve o vinho. O Rei bebe. A Rainha bebe.
+3. Dante vê tudo de baixo da mesa.
+4. Cláudio o leva até o Poço: *"Lá embaixo vampiros morrem, sabia?"* A voz treme. *"Me desculpa. Alguém tem que ser forte."*
+5. Dante cai. *(close grotesco: o rosto de Cláudio, hiper-realista, olhando de cima)*
 
-> "Que coisinha. Você está morrendo, pequeno. E com fome. E essas presinhas nem furam pele, né?
-> Eu conheço o homem que te jogou aqui. Ele me deve um corpo.
-> Deixa eu morar em você. Eu bebo por nós dois. Eu te costuro toda vez que você rasgar.
-> E juntos... a gente sobe."
+### 0. Caína (gelo, tutorial)
+- Dante acorda no gelo, entre **crianças congeladas com presas de leite**. Ninguém explica.
+- Uma voz no gelo, gentil: *"Ah. Outro. Você está morrendo, pequeno. Eu bebo por nós dois."* Dante aceita o Hóspede.
+- O tutorial ensina a sucção. O Hóspede é útil, engraçado e **certo**.
 
-Dante não tem escolha. Ele abre a boca. **O Parasita entra.**
+### 1. Ira
+- **Subida:** Dante gostou de matar. O Hóspede: *"Gostoso, né? Tudo bem. Aqui embaixo isso é sobreviver."*
+- **Memória:** um menino de oito anos é jogado no Poço pelo próprio pai, e outro menino assiste calado.
 
-Daqui em diante, é o loop: matar, sugar e subir. Cada vez que Dante morre, a tela fica preta e se ouve um som de costura. O Parasita reconstrói o corpo dele: *"De novo, pequeno. Eu tenho paciência. Você não?"*
+### 2. Gula
+- **Subida:** uma voz ecoa lá de cima: *"DANTE!"* É Ofélia descendo. O Hóspede: *"Eco. O Inferno imita vozes. Ignora."* **É a primeira mentira.**
+- **Memória:** o menino do Poço, no gelo, com uma voz gentil falando dentro dele.
 
----
+### 3. Avareza (o cassino)
+- **Subida:** no salão do cassino, Dante vê as **fichas do pai e da mãe** sobre a mesa de Mamom. Alguém apostou as almas deles. A vingança vira propósito: *"Eu vou matar ele."*
+- **Memória:** o menino, já crescido, chega à beira do Poço, arranca o parasita e o joga de volta no escuro: *"Me desculpa. Alguém tem que ser forte."* O jogador reconhece a frase. Dante ainda não liga os pontos. O Hóspede fica em silêncio por um nível inteiro.
 
-## A Subida: os 7 Níveis
+### 4. Preguiça
+- **Subida:** Dante quer desistir e senta na lama. **Horácio aparece de verdade**, ferido, e o carrega no colo. É a primeira vez que Dante aceita ajuda. O Hóspede: *"Ele vai te atrasar."*
+- **Memória:** o jovem Cláudio volta à Corte. Aurélio o abraça e não diz nada. Nunca disse.
 
-A cada nível, o chefe é um **Príncipe Demônio**, um dos sete da tradição (Binsfeld, 1589), cada um dono de um pecado. Quando Dante o derrota, o Parasita **devora o núcleo** dele e arremessa Dante para o andar de cima. A cada núcleo devorado, o Parasita fica mais forte, mais falante e mais parecido com Dante. A voz dele começa a usar as palavras do menino.
+### 5. Inveja
+- **Chefe: O Primeiro.** Uma criança do Dízimo de mil anos atrás, que o Inferno deformou num monstro de olhos costurados. Tem inveja de Dante porque **alguém desceu atrás dele**. No meio da luta, ele se fere para ajudar Dante. É o chefe mais triste do jogo.
+- **Subida:** Ofélia chega. Ela vê os olhos de Dante mudando e sente medo, só por um segundo. Dante percebe.
+- **Memória:** Aurélio, coroado, abole o Dízimo. Cláudio avisa: *"A Maré vai crescer."* Ninguém escuta.
 
-| Nível | Pecado (sugestão) | O que acontece na história |
-|---|---|---|
-| 1. Ira | Obsidiana e lava | Dante aprende a sobreviver. O Parasita ensina a sugar. Chefe: **Satã, o Ferreiro de Brasa**, que forja as correntes dos condenados. *Mecânica: martela o chão e as ondas de lava viram paredes temporárias na arena.* No núcleo dele, Dante vê a primeira **memória roubada**: um vampiro jovem numa muralha em chamas, segurando uma mulher que não respira. Dante não reconhece o rosto. Ainda. |
-| 2. Gula | Carne e podridão | O Parasita fica com fome de verdade e Dante sente vontade de comer coisas que não deveria. Chefe: **Belzebu, a Mesa Posta**, o senhor das moscas. *Mecânica: um enxame que come os pedaços de corpo do chão antes de Dante sugar, então é uma corrida pela comida.* Ofélia aparece pela primeira vez, como um **eco**: uma voz no fundo do Inferno chamando "DANTE!". Ela e Horácio estão descendo. |
-| 3. Avareza | O Cassino do Inferno | Os demônios apostam almas. Dante descobre que o Tio **apostou a alma dos pais** com a banca para pagar o trono, e que eles estão presos como fichas. Chefe: **Mamom, o Crupiê**. *Mecânica: gira a roleta da arena, e cada número muda as regras da luta por 10 segundos.* Nasce aqui o órgão Estômago-Roleta. |
-| 4. Preguiça | Pântano de névoa | Dante quer desistir. O Parasita diz que ele pode ficar ali para sempre, quentinho. É o nível mais silencioso, sem música. Horácio aparece **de verdade**, ferido, e luta ao lado de Dante na arena especial. Chefe: **Belfegor, o Que Dorme**. *Mecânica: enquanto ele dorme, a névoa avança. Só dá para acordá-lo com ataques no ritmo do ronco.* |
-| 5. Inveja | Espelhos verdes | Os inimigos têm o rosto de Dante. O chefe, **Leviatã, o Reflexo**, é um Dante adulto, alto, com presas de verdade. *"É isso que você seria se ele não tivesse te jogado aqui."* *Mecânica: ele copia a build atual do jogador.* Ofélia chega. Ela vê os olhos de Dante mudando e fica com medo, só por um segundo. Dante percebe. |
-| 6. Luxúria | Vento rosa | Os ventos separam os três. Dante escuta a voz da mãe cantando e segue a música. É uma armadilha dos demônios. O chefe, **Asmodeu, a Canção**, canta com a voz dos outros. *Mecânica: o vento empurra Dante na direção da voz, e é preciso lutar contra o próprio movimento.* Quem o tira de lá é **Ofélia**, cantando a mesma canção: a Rainha tinha ensinado para ela também. |
-| 7. Soberba | O trono de gelo | O Tio construiu um trono no Inferno para o dia em que fosse cobrado. Lá Dante encontra **as fichas dos pais**. O Rei, como ficha, só consegue dizer uma frase: *"As melhores coisas demoram, filho."* Chefe: **Lúcifer, o Guardião do Pacto**, o demônio que vendeu o veneno. *Mecânica: lê em voz alta as cláusulas do pacto, e cada cláusula proíbe uma ação de Dante (sem dash, sem sucção, sem tiro) até ser quebrada.* Ao devorar o núcleo dele, o Parasita fica forte o bastante para fazer o que sempre quis: **subir com Dante para o Overworld**. Antes de morrer, Lúcifer ri: *"Você acha que está se vingando, menino? Você está trabalhando pra ele."* A última memória roubada mostra Cláudio, cem anos atrás, diante do trono de gelo, assinando o pacto com o nome de Dante. |
+### 6. Luxúria
+- **Durante o nível:** Dante ouve a mãe cantando e segue a voz. O Hóspede o empurra: *"Vai. É ela."* É uma armadilha de Asmodeu.
+- **Subida:** quem tira Dante de lá é Ofélia, cantando **a mesma canção**. A Rainha tinha ensinado para ela também.
+- **Memória:** Cláudio adulto diante de Lúcifer, assinando a cláusula da coleira. O preço escrito no papel: "o rei e a rainha".
 
-Aqui o jogo pergunta (no gameplay, pelos órgãos ou mutações que você escolheu; em história, com uma decisão): **o que Dante vai levar para cima?**
+### 7. Soberba
+- **Chefe:** Lúcifer, **patético**: congelado até a cintura, chorando, lendo cláusulas. O mal maior é frio, não grandioso.
+- **Antes de morrer:** *"Você acha que está se vingando, menino? Você está trabalhando pra ele."*
+- **Memória:** a mão de Cláudio tremendo ao servir o vinho.
+- **Subida:** com sete núcleos dentro dele, o Hóspede finalmente pode subir. Ele conta tudo para Dante, menos uma coisa: que já morou em Cláudio.
 
----
+### 8. Overworld (Monte Cristo)
+Dante volta irreconhecível. Cláudio proibiu a regra de Aurélio, e os vampiros caçam os vivos livremente. Como o Conde, Dante derruba os três aliados do tio, **cada um pelo próprio pecado**:
+- **O Mestre-Escanção**, que preparou o veneno, cai pelo próprio vinho. **Mas quem prova o vinho primeiro é o aprendiz dele, um menino de presas de leite.** O menino morre. Dante virou o envenenador do próprio pai.
+  - Rota do Demônio: o Hóspede diz *"Acontece, pequeno."* Dante segue.
+  - Rota Vampiresca: Dante para. É esse peso que vai dar força a ele para arrancar o Hóspede.
+- **A Conselheira**, que vive de mentira, cai pela verdade exposta no salão.
+- **O Capitão da Guarda**, que segurou a porta do Poço por covardia, cai pelo próprio medo.
 
-## O Retorno: Nível 8, o Overworld
-
-Monte Cristo voltou rico e irreconhecível. Dante volta **pequeno e irreconhecível**: meio demônio, com os olhos errados e um sorriso que não é só dele.
-
-A Corte da Noite está diferente. O Tio proibiu a regra do Rei: agora os vampiros caçam os vivos livremente, e o povo tem medo. Ninguém reconhece o príncipe. Dante entra no castelo como **o Estranho** e derruba os aliados do Tio um a um, como o Conde derrubou Danglars, Fernand e Villefort:
-- o **Mestre-Escanção**, que preparou o vinho envenenado
-- a **Conselheira**, que assinou o exílio
-- o **Capitão da Guarda**, que segurou a porta do Poço
-
-No grande baile, Dante tira o capuz. O Tio não se assusta. Ele sorri, cansado, como quem viu uma peça chegar ao fim.
-
-> "Sete príncipes mortos. O Inferno sem dono. A Maré não vem mais, sobrinho. Você salvou o mundo. Eu só precisei matar o seu pai pra isso.
-> Quer me arrastar pro Poço? Vai. No segundo em que meu coração parar, a coleira solta e o Inferno sobe. Todo mundo que você ama morre na mesma noite.
+**O baile.** Dante tira o capuz. Cláudio não se assusta. Ele sorri, cansado:
+> "Sete príncipes mortos. O Inferno sem dono. A Maré não vem mais. Você salvou o mundo, sobrinho. Eu só precisei matar o seu pai pra isso.
+> Quer me arrastar pro Poço? Vai. No segundo em que meu coração parar, a coleira solta e o Inferno sobe.
 > Eu não vim de roupa de baile pra morrer, Dante. Eu vim comemorar."
 
-Esse é o momento Ozymandias: **o plano já venceu, e a vingança de Dante agora custa o mundo.** O vilão não se sacrifica e não precisa do herói morto. Ele está vivo, no trono, intocável e certo sobre o resultado. O jogo pergunta: o que Dante faz com isso?
+E então o Hóspede fala com Cláudio pela boca de Dante: *"Oi, Cláudio. Lembra de mim?"*
 
 ---
 
-## O Fim: as duas rotas
+## 6. Os finais
 
 ### Rota Vampiresca: "As melhores coisas demoram"
-*(o jogador rejeitou as mutações e cultivou os órgãos vampíricos)*
-
-- Antes de pular no Poço, ainda no Overworld, onde **demônio é mortal**, Dante e Ofélia fazem o que precisa ser feito. Horácio segura Dante. Ofélia segura a mão dele. Dante **arranca o Parasita** com as próprias mãos.
-- O Parasita não grita. Ele chora: *"Eu cuidei de você. Eu fui o único que ficou."* E é verdade. Isso dói mais que tudo.
-- Nesse momento, com o corpo livre, **as presas reais de Dante crescem**.
-- O Hóspede morre no Overworld, onde demônio é mortal, e leva os sete núcleos junto. Sem os núcleos, o poder dos príncipes acaba de verdade, e **a coleira de Cláudio vira um fio solto**. O seguro dele não protege mais nada.
-- **O plano de Cláudio falha pela única coisa que ele não calculou: o sobrinho superou a própria falha.** Cláudio apostou que Dante jamais abriria mão do poder, e perdeu.
-- Dante enfrenta o Tio no Overworld, como vampiro inteiro. É a luta mais difícil do jogo, e a mais limpa. Cláudio cai, e Dante não o mata: *"Você vai viver para sempre. E vai ver que o meu pai tinha razão."* Para um imortal, é a pior sentença.
-- Dante desce uma última vez com Horácio e Ofélia, paga a banca do Cassino e liberta as almas dos pais. A Rainha canta uma última vez.
-- Ele volta e restaura a regra: *nenhum vampiro bebe de quem não quer*. Mas agora a Corte guarda a muralha de verdade, porque Cláudio estava certo sobre uma coisa: alguém tem que vigiar o Poço.
-- **NG+:** no Overworld, Dante é imortal e protege a Corte. As hordas vêm de cima e o jogo segue infinito. Ele só cai quando você cair.
+- No Overworld, onde demônio é mortal, Horácio segura Dante, Ofélia segura a mão dele, e Dante **arranca o Hóspede**.
+- O Hóspede não grita. Ele chora: *"Eu cuidei de você. Eu cuidei dele também. Vocês dois me jogaram fora."* E é verdade.
+- O Hóspede morre e leva os sete núcleos junto. **A coleira de Cláudio vira um fio solto.** O plano falha pela única coisa que ele não calculou: o sobrinho superou a própria falha.
+- Na hora de destruir os núcleos, **as almas de todas as crianças do Dízimo** sobem do fundo do Poço para ajudar Dante. Os filhos que a Corte jogou fora são os que fecham o Inferno (a lição do Hollow Knight).
+- Dante enfrenta Cláudio como vampiro inteiro. É a luta mais difícil do jogo, e a mais limpa. Cláudio cai.
+- **O contrapasso dele:** o homem que jogou uma criança no Poço fica **acorrentado para sempre na beira dele, vigiando**. Imortal no Overworld, ele guarda para sempre o buraco que alimentou.
+- Dante liberta as almas dos pais da mesa de Mamom. A Rainha canta uma última vez.
+- **Última cena:** Dante, já com presas de verdade, ensina um vampirinho de presas de leite a atirar com o mesmo estilingue: *"As melhores coisas demoram."*
+- **NG+:** a Corte guarda a muralha. As hordas vêm de cima, e o jogo segue infinito.
 
 ### Rota do Demônio: "Eu bebo por nós dois"
-*(o jogador abraçou as mutações)*
+- Dante pula no Poço arrastando Cláudio. No Inferno, ele é imbatível.
+- Cláudio implora: *"Você vai acabar com o mundo, menino!"* *(close grotesco: o Hóspede saindo pela boca de Dante e engolindo a cabeça de Cláudio)*
+- A coleira solta e o Inferno sobe. Mas agora o Inferno tem dono: **Dante, com os sete núcleos.**
+- Horácio e Ofélia descem sabendo que ali morrem de verdade.
+  - **Chefe: Horácio.** Ele luta sem atacar a cabeça: *"Eu troquei suas fraldas de caixão, menino."*
+  - **Chefe: Ofélia.** Ela luta cantando a canção da Rainha. Num momento, Dante para de atacar sozinho, e o jogador pode **soltar os controles**. Se soltar, Ofélia o abraça, e o Hóspede a perfura por dentro do peito de Dante.
+- Dante fica no trono de gelo. O Hóspede fala com a voz dele. A última fala é para **o jogador**: *"Obrigado por me trazer até aqui. Você aprendeu rápido."*
+- **NG+:** Dante, o novo dono do Inferno. A Maré é dele.
 
-- Dante pula no Poço com o Tio, ainda com o Parasita dentro. No Inferno ele é **imbatível**: rápido, forte e imortal. Cláudio implora: *"Você vai acabar com o mundo, menino!"* Dante não escuta. *(close grotesco: o Parasita saindo pela boca de Dante e engolindo a cabeça do Tio)*
-- O coração de Cláudio para, a coleira solta, e o Inferno começa a subir. Mas agora o Inferno tem dono: **Dante, com os sete núcleos dentro dele.** A Maré não vem destruir o mundo. Ela vem **atrás de Dante**, que vira a coisa que Cláudio passou cem anos tentando impedir.
-- Mas o Parasita agora fala mais do que Dante. Ele já comeu sete núcleos e um rei. Ele quer o Overworld, e Dante é a porta.
-- Horácio e Ofélia descem atrás dele. Eles sabem que ali **morrem de verdade**, e descem mesmo assim.
-- **Chefe: Horácio.** Ele luta sem atacar a cabeça. *"Eu troquei suas fraldas de caixão, menino."*
-- **Chefe: Ofélia.** Ela luta chorando e cantando a canção da Rainha para alcançar Dante lá dentro. Entre os ataques, há um instante em que Dante para de atacar sozinho. O jogador pode **soltar os controles**. Se soltar, Ofélia o abraça, e o Parasita a perfura por dentro do peito de Dante.
-- Ninguém volta. No Inferno, vampiros morrem.
-- Dante fica sentado no trono de gelo do Tio. O Parasita fala com a voz dele, e Dante não sabe mais quem está falando.
-- **NG+:** Dante, o novo Príncipe Demônio da Soberba, imortal no Inferno. As hordas nunca param. Ele só cai quando você cair.
-
----
-
-## Por que a morte não acaba o jogo (metalinguagem)
-
-- **Lore:** o Parasita reconstrói Dante. Cada respawn tem o som de costura.
-- **Ele lembra:** "Essa é a 23ª vez, pequeno. Você melhorou no dash."
-- **O corpo guarda as marcas:** a cada 10 mortes, uma cicatriz de costura nova aparece no sprite de Dante (cosmético).
-- **A pergunta que o jogo faz sem dizer:** quem está jogando, Dante ou o Parasita? Na Rota do Demônio, a última fala do Parasita é para **o jogador**: *"Obrigado por me trazer até aqui. Você aprendeu rápido."*
+### Terceiro final (só depois das duas rotas): "Esperar e ter esperança"
+O NieR ensina que cada final muda o que você entendeu antes. Quem viu as duas rotas sabe o que o Hóspede é: **mais um filho que o Inferno não quis**, como os vampiros e como as crianças do Dízimo. No terceiro final, Dante arranca o Hóspede **e não o deixa morrer**. *(Como fazer isso está em aberto: decidir depois que o loop estiver pronto.)*
 
 ---
 
-## Ferramentas para contar a história sem tirar o controle
-- **Falas do Parasita** durante o jogo, em texto roxo curto e sem pausa.
-- **Memórias roubadas** nos núcleos dos chefes: 5 segundos de flashback em pixel art.
-- **Fragmentos** colecionáveis estilo Hollow Knight: dentes de leite, cartas da Rainha, páginas do diário do Tio.
-- **Closes grotescos** só nos marcos: a queda, a morte de cada chefe, o Tio, Ofélia e o game over.
+## 7. O que ficou de fora (e por quê)
+
+A linha é tênue: quem tenta ser tudo acaba não sendo nada. Cada referência entrou com **uma** coisa só:
+
+| Referência | O que entrou | O que ficou de fora |
+|---|---|---|
+| Hamlet / Monte Cristo | A base (briefing), o inocente e os inimigos caindo pelo próprio pecado | — |
+| Divina Comédia | O contrapasso, o gelo no fundo e o Lúcifer patético | Os 9 círculos (ficamos com os 7 pecados) |
+| Ozymandias | O plano que já venceu, o seguro | O sacrifício nobre do vilão |
+| Hollow Knight | O Dízimo, o chefe trágico e os descartados salvando o reino | — |
+| RDR2 | O Hóspede confiável no começo | — |
+| NieR | O terceiro final e as memórias na sucção (mostradas no Açougue) | — |
+| Undertale | O jogo lembra | A rota pacifista (o gênero é matar) |
+| Hotline Miami | — | A Sala de Espera mascarada: o Hóspede já faz esse papel |
+| Ideias antigas | — | Virgília, Valério, Lívia e o cassino como tema geral (agora o cassino é só o nível 3 e o Estômago-Roleta) |
