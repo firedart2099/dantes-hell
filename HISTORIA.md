@@ -83,11 +83,12 @@ Todo o resto sai dessa simetria:
 2. Envenenou o irmão, porque Aurélio jamais aceitaria sacrificar o filho.
 3. Jogou Dante no Poço sabendo que o Hóspede o encontraria.
 4. Esperou. Cada chefe que Dante derrota é **um passo do plano de Cláudio**.
-5. O último passo: o Inferno só se fecha se um vampiro de sangue real **morrer lá embaixo**. É ele mesmo. Cláudio sabe que Dante vai voltar por vingança e arrastá-lo para o Poço. **Ele conta com isso.**
+5. **O seguro.** Antes de tudo, Cláudio fez Lúcifer assinar uma cláusula: quando os sete morrerem, a **coleira do Inferno** passa para o coração dele. Enquanto Cláudio viver, o Inferno fica fechado. **Se ele morrer, o Inferno sobe.** Ele não planejou morrer: planejou ser **impossível de matar sem acabar o mundo**.
+6. **A aposta.** Os sete núcleos ficam dentro do Hóspede, dentro de Dante. Cláudio aposta na falha do sobrinho: um menino que tem vergonha de ser fraco **nunca** vai abrir mão desse poder. Enquanto Dante carregar os núcleos, Cláudio está protegido.
 
 **Ele é o espelho de Dante.** Os dois perderam a família por causa da escolha de outra pessoa. Os dois eram "o fraco" da família: Cláudio também nasceu com presas de leite e precisou ficar forte a qualquer custo. A Rota do Demônio é Dante virando Cláudio.
 
-**O que custa para ele.** Ele amava o irmão. Ainda guarda a faca com que Aurélio talhou o estilingue de Dante. E o plano termina com a própria morte. Na beira do Poço, antes de soltar o sobrinho, ele sussurra uma frase que o jogador só entende no fim: *"Me desculpa. Alguém tem que ser forte."*
+**O que custa para ele.** Ele amava o irmão. Ainda guarda a faca com que Aurélio talhou o estilingue de Dante. E sabe que a coleira o prende ao trono para sempre: ele nunca mais vai poder descansar, nem morrer. Na beira do Poço, antes de soltar o sobrinho, ele sussurra uma frase que o jogador só entende no fim: *"Me desculpa. Alguém tem que ser forte."*
 
 **Teste da frase única:** *"Se os vampiros não ficarem fortes, o Inferno engole o mundo, e a bondade do meu irmão ia deixar isso acontecer."* Dá para concordar em parte. Passa.
 
@@ -154,9 +155,10 @@ A Corte da Noite está diferente. O Tio proibiu a regra do Rei: agora os vampiro
 No grande baile, Dante tira o capuz. O Tio não se assusta. Ele sorri, cansado, como quem viu uma peça chegar ao fim.
 
 > "Sete príncipes mortos. O Inferno sem dono. A Maré não vem mais, sobrinho. Você salvou o mundo. Eu só precisei matar o seu pai pra isso.
-> Falta um passo. Um vampiro de sangue real tem que morrer lá embaixo. Pode me arrastar. Eu vim de roupa de baile."
+> Quer me arrastar pro Poço? Vai. No segundo em que meu coração parar, a coleira solta e o Inferno sobe. Todo mundo que você ama morre na mesma noite.
+> Eu não vim de roupa de baile pra morrer, Dante. Eu vim comemorar."
 
-Esse é o momento Ozymandias: **a vingança de Dante é a última peça do plano do vilão.** O jogo para de empurrar e pergunta: o que Dante faz com isso?
+Esse é o momento Ozymandias: **o plano já venceu, e a vingança de Dante agora custa o mundo.** O vilão não se sacrifica e não precisa do herói morto. Ele está vivo, no trono, intocável e certo sobre o resultado. O jogo pergunta: o que Dante faz com isso?
 
 ---
 
@@ -168,8 +170,9 @@ Esse é o momento Ozymandias: **a vingança de Dante é a última peça do plano
 - Antes de pular no Poço, ainda no Overworld, onde **demônio é mortal**, Dante e Ofélia fazem o que precisa ser feito. Horácio segura Dante. Ofélia segura a mão dele. Dante **arranca o Parasita** com as próprias mãos.
 - O Parasita não grita. Ele chora: *"Eu cuidei de você. Eu fui o único que ficou."* E é verdade. Isso dói mais que tudo.
 - Nesse momento, com o corpo livre, **as presas reais de Dante crescem**.
-- O Hóspede morre no Overworld, onde demônio é mortal, levando os sete núcleos junto. **O Inferno se fecha sem que ninguém precise morrer lá embaixo.** O plano de Cláudio estava certo no objetivo e errado no preço: havia outro caminho, e era o caminho lento.
-- Dante enfrenta o Tio no Overworld, como vampiro inteiro. É a luta mais difícil do jogo, e a mais limpa. Cláudio cai de joelhos e pede para ser arrastado ao Poço. Dante não arrasta: *"Você vai viver para sempre. E vai ver que o meu pai tinha razão."* Para um imortal, é a pior sentença.
+- O Hóspede morre no Overworld, onde demônio é mortal, e leva os sete núcleos junto. Sem os núcleos, o poder dos príncipes acaba de verdade, e **a coleira de Cláudio vira um fio solto**. O seguro dele não protege mais nada.
+- **O plano de Cláudio falha pela única coisa que ele não calculou: o sobrinho superou a própria falha.** Cláudio apostou que Dante jamais abriria mão do poder, e perdeu.
+- Dante enfrenta o Tio no Overworld, como vampiro inteiro. É a luta mais difícil do jogo, e a mais limpa. Cláudio cai, e Dante não o mata: *"Você vai viver para sempre. E vai ver que o meu pai tinha razão."* Para um imortal, é a pior sentença.
 - Dante desce uma última vez com Horácio e Ofélia, paga a banca do Cassino e liberta as almas dos pais. A Rainha canta uma última vez.
 - Ele volta e restaura a regra: *nenhum vampiro bebe de quem não quer*. Mas agora a Corte guarda a muralha de verdade, porque Cláudio estava certo sobre uma coisa: alguém tem que vigiar o Poço.
 - **NG+:** no Overworld, Dante é imortal e protege a Corte. As hordas vêm de cima e o jogo segue infinito. Ele só cai quando você cair.
@@ -177,7 +180,8 @@ Esse é o momento Ozymandias: **a vingança de Dante é a última peça do plano
 ### Rota do Demônio: "Eu bebo por nós dois"
 *(o jogador abraçou as mutações)*
 
-- Dante pula no Poço com o Tio, ainda com o Parasita dentro. No Inferno ele é **imbatível**: rápido, forte e imortal. O Tio não reage. Morre sorrindo e dizendo *"obrigado"*. **O plano de Cláudio se completa exatamente como ele quis.** *(close grotesco: o Parasita saindo pela boca de Dante e engolindo a cabeça do Tio)*
+- Dante pula no Poço com o Tio, ainda com o Parasita dentro. No Inferno ele é **imbatível**: rápido, forte e imortal. Cláudio implora: *"Você vai acabar com o mundo, menino!"* Dante não escuta. *(close grotesco: o Parasita saindo pela boca de Dante e engolindo a cabeça do Tio)*
+- O coração de Cláudio para, a coleira solta, e o Inferno começa a subir. Mas agora o Inferno tem dono: **Dante, com os sete núcleos dentro dele.** A Maré não vem destruir o mundo. Ela vem **atrás de Dante**, que vira a coisa que Cláudio passou cem anos tentando impedir.
 - Mas o Parasita agora fala mais do que Dante. Ele já comeu sete núcleos e um rei. Ele quer o Overworld, e Dante é a porta.
 - Horácio e Ofélia descem atrás dele. Eles sabem que ali **morrem de verdade**, e descem mesmo assim.
 - **Chefe: Horácio.** Ele luta sem atacar a cabeça. *"Eu troquei suas fraldas de caixão, menino."*
