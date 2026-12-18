@@ -77,6 +77,24 @@ Na Mesa Zero, Dante enfrenta **Valério, o Crupiê**, em três fases: a roleta, 
 ### NG+ "Mesa 2, 3, 4..."
 Depois de qualquer final, a roleta gira de novo: "A CASA NUNCA FECHA". A Mesa N traz inimigos mais fortes, novos modificadores (círculos com dois pecados), cores novas de roupa e falas novas do Hóspede. É infinito, e a dificuldade sobe aos poucos.
 
+### Por que Dante volta quando morre (metalinguagem)
+Vampiro não morre no Inferno: ele já está morto. Quando Dante cai, a Casa **desconta** ele como ficha e o devolve ao fundo da mesa, o gelo do Círculo 9. A Casa lucra com cada tentativa: as almas que você gasta na Cripta **vão para a Casa**. O lojista avisa: *"Toda vez que você paga, a casa ganha um pouco."*
+
+O Hóspede também lembra de cada morte ("DE NOVO? A GENTE JÁ FEZ ISSO 37 VEZES."), porque ele precisa de um hospedeiro vivo. A run aparece como **"APOSTA Nº 38"**. No final verdadeiro, Dante entende que as mortes eram a roleta girando, e que sair do loop é parar de apostar.
+
+### A Sala de Espera (cada morte)
+Depois de morrer, Dante acorda numa sala cinza de cassino fechado: luz fluorescente piscando e três apostadores mascarados numa mesa, o **Cão**, o **Corvo** e o **Bode**. Eles comentam a run, fazem perguntas incômodas e nunca respondem as de Dante:
+- "VOCÊ GOSTA DE MACHUCAR OS OUTROS, DANTE?"
+- "QUEM TE DISSE QUE VOCÊ FOI EXILADO?"
+- "A MORCEGUINHA SABE MAIS DO QUE DIZ."
+
+As máscaras são as três vezes em que o Rei Lúcio tentou subir antes de Dante e perdeu. Essa revelação vem aos poucos, em fragmentos.
+
+### Lore em pedaços (estilo Hollow Knight)
+- **Fichas de Memória:** colecionáveis raros nos mapas, cada um com uma frase gravada (de condenados, de demônios ou do próprio Rei). Juntas, elas contam o que aconteceu de verdade na noite da Lua Vermelha.
+- O cenário conta a história: estátuas de vampiros quebradas no Limbo, mesas de jogo abandonadas, placas de "A CASA SEMPRE GANHA" riscadas por alguém que tentou fugir.
+- Ninguém explica tudo. O jogador monta.
+
 ---
 
 ## 4. Sistemas
