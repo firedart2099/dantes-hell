@@ -19,7 +19,7 @@ Todo o resto sai dessa simetria:
 
 ## Personagens
 
-**Dante.** Príncipe herdeiro dos vampiros, ainda criança. Tem presas de leite, não consegue sugar sangue e tem medo de escuro (de vergonha, não conta pra ninguém). Carrega o estilingue que o pai fez para ele com um galho da árvore do castelo. É gentil, teimoso e não sabe ainda que é capaz de odiar.
+**Dante.** Príncipe herdeiro dos vampiros, ainda criança. Tem presas de leite, não consegue sugar sangue e tem medo de escuro (de vergonha, não conta pra ninguém). Carrega o estilingue que o pai fez para ele com um galho da árvore do castelo. É gentil, teimoso e não sabe ainda que é capaz de odiar. **Falha:** vergonha de ser fraco, que vira sede de poder e de vingança (veja "Dante: o arco do herói").
 
 **Rei Aurélio e Rainha Selene.** Governavam a Corte da Noite com uma regra: *nenhum vampiro bebe de quem não quer*. O Rei ensinou Dante a atirar com o estilingue. A Rainha cantava para ele dormir no caixão.
 
@@ -30,6 +30,41 @@ Todo o resto sai dessa simetria:
 **Horácio.** Velho guarda-costas e mordomo do castelo, que criou Dante quando os pais estavam ocupados demais reinando. Silencioso, leal e com uma cicatriz de estaca no peito. Foi o único que não acreditou na versão do Tio.
 
 **Ofélia.** Filha de Horácio e melhor amiga de Dante desde que os dois tinham presas de leite. Corajosa, debochada e boa de mira (foi ela quem ensinou Dante a acertar morcegos com o estilingue). Na Rota do Demônio, ela é o coração partido do jogo.
+
+---
+
+## Dante: o arco do herói
+
+> Modelos: Thorfinn (*Vinland Saga*), pela vingança que é tirada dele e pelo vazio que vem depois, e Tony Stark, pela primeira fala que vira a última. Um bom herói tem uma falha real e a supera pagando caro.
+
+**A falha.** Dante tem vergonha de ser fraco. Ele aceitaria qualquer poder para nunca mais ficar embaixo da mesa vendo alguém que ama morrer. No Inferno, essa vergonha vira **ódio**, e o ódio vira o motor da subida.
+
+**A falha está nas mãos do jogador.** As mutações do Hóspede são mais fáceis e mais fortes no começo. Toda vez que o jogador escolhe o poder rápido, ele sente a mesma tentação de Dante. A Rota do Demônio não é um "final ruim" sorteado: é **o herói falhando no próprio arco**, junto com quem está jogando.
+
+**O que quebra a cada nível:**
+| Nível | O que muda em Dante |
+|---|---|
+| Prólogo | Um menino gentil que tem vergonha das presas de leite. O pai diz: *"As melhores coisas demoram."* |
+| 1. Ira | Ele mata pela primeira vez e gosta. O Hóspede: *"Gostoso, né?"* |
+| 2. Gula | Ele come o que não deveria e perde um pedaço da inocência. |
+| 3. Avareza | Descobre que os pais são fichas. A vingança vira propósito: *"Eu vou matar ele."* |
+| 4. Preguiça | Quer desistir. Horácio o carrega no colo. É a primeira vez que ele aceita ajuda. |
+| 5. Inveja | Vê o Dante adulto que ele poderia ser e quer aquilo. Ofélia sente medo dele, só por um segundo, e ele percebe. É a primeira rachadura. |
+| 6. Luxúria | Segue a voz da mãe até uma armadilha. Ofélia o salva cantando, e ele lembra que amor também é força. |
+| 7. Soberba | Descobre que a subida inteira foi o plano de Cláudio. **A vingança é tirada dele**, como o Askeladd foi tirado do Thorfinn. Fica vazio. |
+| 8. Overworld | Para não sentir o vazio, vira o Conde de Monte Cristo: frio, manipulador, parecido com o tio. No baile, entende que matar Cláudio é exatamente o que Cláudio quer. |
+
+**A superação (Rota Vampiresca).** O "eu não tenho inimigos" de Dante é a frase do pai, enfim entendida: *nenhum vampiro bebe de quem não quer*. Não é sobre não ter força, é sobre não deixar a força decidir por você. Ele paga três preços:
+1. **Arranca o Hóspede**, o único que nunca o abandonou e que, do jeito dele, o amava.
+2. **Abre mão da vingança** e deixa Cláudio vivo.
+3. **Carrega a culpa** de tudo o que fez subindo, como o Thorfinn na fazenda, e passa a vigiar o Poço para que nenhuma criança caia nele de novo.
+
+**Primeira fala, última fala.** O jogo abre com o Rei Aurélio ensinando Dante a atirar com o estilingue: *"As melhores coisas demoram."* A última cena da Rota Vampiresca é Dante, já com presas de verdade, ensinando um vampirinho de presas de leite a atirar com o mesmo estilingue, e dizendo a mesma frase.
+
+**Os outros arcos, por contraste:**
+- **Horácio** é o Steve Rogers: ele não muda, quem muda é o mundo em volta dele. É a régua moral fixa da história.
+- **Ofélia** é a consciência de Dante: ela percebe cada passo dele em direção ao tio antes que ele mesmo perceba.
+- **Cláudio** é o Dante que não superou a falha (o Destino para o Thorfinn): a mesma ferida e a escolha oposta.
 
 ---
 
