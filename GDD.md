@@ -21,8 +21,8 @@ matar → sugar sangue → subir de nível → escolher mutação no corpo → e
 > História completa, nível a nível e com os dois finais: [HISTORIA.md](HISTORIA.md).
 
 - **Dante** é o príncipe herdeiro dos vampiros, mas ainda é criança: só tem **presas de leite** e não consegue sugar sangue direito.
-- **O Tio** (nome a definir; sugestão: **Cláudio**, como em *Hamlet*) usurpa o trono, mata os pais de Dante e joga o menino no fundo do Inferno para morrer.
-- Para sobreviver, Dante faz um pacto com um **Demônio Parasita**, que vive dentro dele e funciona como o seu estômago. É o parasita que suga o sangue que as presas de leite não conseguem.
+- **Cláudio, o Tio**, usurpa o trono, mata os pais de Dante (**Rei Aurélio** e **Rainha Selene**) e joga o menino no fundo do Inferno para morrer.
+- Para sobreviver, Dante faz um pacto com **o Hóspede**, um demônio parasita, que vive dentro dele e funciona como o seu estômago. É o parasita que suga o sangue que as presas de leite não conseguem.
 
 ### Regra da imortalidade (lore + gameplay)
 - **Demônios não morrem no Inferno.** Esse é o motivo diegético do respawn infinito: o parasita reconstrói o corpo de Dante a cada morte.
@@ -65,18 +65,18 @@ Cada nível tem:
 - 1 **dungeon/arena especial**
 - 1 **chefe temático de bullet hell**. Ao derrotá-lo, o parasita devora o núcleo do chefe e **arremessa Dante para o andar de cima**.
 
-**Sugestão de tema (a aprovar):** os 7 níveis como os **7 pecados capitais**. A Avareza seria o **cassino do Inferno**, onde vive o tema de cassino e roleta.
+**Tema aprovado:** os 7 níveis são os **7 pecados capitais**, cada um com o seu Príncipe Demônio como chefe. A Avareza seria o **cassino do Inferno**, onde vive o tema de cassino e roleta.
 
-| Nível | Pecado (sugestão) | Paleta mestre |
-|---|---|---|
-| 1 | Ira: **obsidiana e lava** (já existe) | preto, laranja e vermelho |
-| 2 | Gula | verde podre e carne |
-| 3 | Avareza: o cassino | ouro e feltro verde |
-| 4 | Preguiça | cinza, névoa e pântano |
-| 5 | Inveja | verde-veneno e espelhos |
-| 6 | Luxúria | rosa e vento |
-| 7 | Soberba: o trono do Tio no Inferno | branco, ouro e gelo |
-| 8 | **Overworld** | a noite dos vampiros |
+| Nível | Pecado | Paleta mestre | Chefe |
+|---|---|---|---|
+| 1 | Ira: **obsidiana e lava** (já existe) | preto, laranja e vermelho | Satã, o Ferreiro de Brasa |
+| 2 | Gula | verde podre e carne | Belzebu, a Mesa Posta |
+| 3 | Avareza: o cassino | ouro e feltro verde | Mamom, o Crupiê |
+| 4 | Preguiça | cinza, névoa e pântano | Belfegor, o Que Dorme |
+| 5 | Inveja | verde-veneno e espelhos | Leviatã, o Reflexo |
+| 6 | Luxúria | rosa e vento | Asmodeu, a Canção |
+| 7 | Soberba: o trono do Tio no Inferno | branco, ouro e gelo | Lúcifer, o Guardião do Pacto |
+| 8 | **Overworld** | a noite dos vampiros | o Mestre-Escanção, a Conselheira, o Capitão da Guarda e **Cláudio** |
 
 > **Regra de produção:** fechar o Nível 1 inteiro (3 biomas, 9 inimigos, dungeon e chefe) antes de desenhar o Nível 2.
 

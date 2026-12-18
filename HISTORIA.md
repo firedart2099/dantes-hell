@@ -1,6 +1,6 @@
 # DANTE — A História
 
-> Construída em cima do briefing original (Hamlet + Monte Cristo, parasita, duas rotas, Horácio e Ofélia). Nomes marcados com *(sugestão)* esperam aprovação.
+> Construída em cima do briefing original (Hamlet + Monte Cristo, parasita, duas rotas, Horácio e Ofélia). Nomes aprovados em 2026-12-18.
 
 ---
 
@@ -21,11 +21,11 @@ Todo o resto sai dessa simetria:
 
 **Dante.** Príncipe herdeiro dos vampiros, ainda criança. Tem presas de leite, não consegue sugar sangue e tem medo de escuro (de vergonha, não conta pra ninguém). Carrega o estilingue que o pai fez para ele com um galho da árvore do castelo. É gentil, teimoso e não sabe ainda que é capaz de odiar.
 
-**O Rei e a Rainha** *(nomes: sugestão Rei Hamlet e Rainha Gertrudes, ou nomes próprios)*. Governavam a Corte da Noite com uma regra: *nenhum vampiro bebe de quem não quer*. O Rei ensinou Dante a atirar com o estilingue. A Rainha cantava para ele dormir no caixão.
+**Rei Aurélio e Rainha Selene.** Governavam a Corte da Noite com uma regra: *nenhum vampiro bebe de quem não quer*. O Rei ensinou Dante a atirar com o estilingue. A Rainha cantava para ele dormir no caixão.
 
-**O Tio** *(sugestão: Cláudio)*. Irmão mais novo do Rei. Elegante, sorridente e paciente. Acha que vampiros nasceram para reinar sobre os vivos, não para pedir licença. Fez um pacto com um demônio para conseguir o trono e depois traiu o pacto.
+**Cláudio, o Tio.** Irmão mais novo do Rei. Elegante, sorridente e paciente. Acha que vampiros nasceram para reinar sobre os vivos, não para pedir licença. Fez um pacto com um demônio para conseguir o trono e depois traiu o pacto.
 
-**O Parasita** *(nome: sugestão "o Hóspede"; Dante o chama de "Estômago")*. O demônio do pacto do Tio. Foi enganado: o Tio prometeu um corpo para ele subir ao Overworld e não cumpriu. Agora o Parasita quer duas coisas: vingança contra o Tio e **sair do Inferno**. Dante é o veículo perfeito. Fala com voz doce, chama Dante de "pequeno" e é o único que nunca o abandona. É mentor, mãe substituta e predador, tudo ao mesmo tempo (o Abade Faria de *Monte Cristo*, só que ao contrário).
+**O Hóspede (o Parasita).** Dante o chama de "Estômago". O demônio do pacto do Tio. Foi enganado: o Tio prometeu um corpo para ele subir ao Overworld e não cumpriu. Agora o Parasita quer duas coisas: vingança contra o Tio e **sair do Inferno**. Dante é o veículo perfeito. Fala com voz doce, chama Dante de "pequeno" e é o único que nunca o abandona. É mentor, mãe substituta e predador, tudo ao mesmo tempo (o Abade Faria de *Monte Cristo*, só que ao contrário).
 
 **Horácio.** Velho guarda-costas e mordomo do castelo, que criou Dante quando os pais estavam ocupados demais reinando. Silencioso, leal e com uma cicatriz de estaca no peito. Foi o único que não acreditou na versão do Tio.
 
@@ -61,17 +61,17 @@ Daqui em diante, é o loop: matar, sugar e subir. Cada vez que Dante morre, a te
 
 ## A Subida: os 7 Níveis
 
-A cada nível, o chefe é um **Príncipe Demônio**. Quando Dante o derrota, o Parasita **devora o núcleo** dele e arremessa Dante para o andar de cima. A cada núcleo devorado, o Parasita fica mais forte, mais falante e mais parecido com Dante. A voz dele começa a usar as palavras do menino.
+A cada nível, o chefe é um **Príncipe Demônio**, um dos sete da tradição (Binsfeld, 1589), cada um dono de um pecado. Quando Dante o derrota, o Parasita **devora o núcleo** dele e arremessa Dante para o andar de cima. A cada núcleo devorado, o Parasita fica mais forte, mais falante e mais parecido com Dante. A voz dele começa a usar as palavras do menino.
 
 | Nível | Pecado (sugestão) | O que acontece na história |
 |---|---|---|
-| 1. Ira | Obsidiana e lava | Dante aprende a sobreviver. O Parasita ensina a sugar. Chefe: **o Ferreiro de Brasa**, que forja as correntes dos condenados. No núcleo dele, Dante vê a primeira **memória roubada**: o Tio comprando o veneno de um demônio. |
-| 2. Gula | Carne e podridão | O Parasita fica com fome de verdade e Dante sente vontade de comer coisas que não deveria. Chefe: **a Mesa Posta**. Ofélia aparece pela primeira vez, como um **eco**: uma voz no fundo do Inferno chamando "DANTE!". Ela e Horácio estão descendo. |
-| 3. Avareza | O Cassino do Inferno | Os demônios apostam almas. Dante descobre que o Tio **apostou a alma dos pais** com a banca para pagar o trono, e que eles estão presos como fichas. Chefe: **o Crupiê**. Nasce aqui o órgão Estômago-Roleta. |
-| 4. Preguiça | Pântano de névoa | Dante quer desistir. O Parasita diz que ele pode ficar ali para sempre, quentinho. É o nível mais silencioso, sem música. Horácio aparece **de verdade**, ferido, e luta ao lado de Dante na arena especial. |
-| 5. Inveja | Espelhos verdes | Os inimigos têm o rosto de Dante. O chefe, **o Reflexo**, é um Dante adulto, alto, com presas de verdade. *"É isso que você seria se ele não tivesse te jogado aqui."* Ofélia chega. Ela vê os olhos de Dante mudando e fica com medo, só por um segundo. Dante percebe. |
-| 6. Luxúria | Vento rosa | Os ventos separam os três. Dante escuta a voz da mãe cantando e segue a música. É uma armadilha dos demônios. Quem o tira de lá é **Ofélia**, cantando a mesma canção: a Rainha tinha ensinado para ela também. |
-| 7. Soberba | O trono de gelo | O Tio construiu um trono no Inferno para o dia em que fosse cobrado. Lá Dante encontra **as fichas dos pais**. O Rei, como ficha, só consegue dizer uma frase: *"As melhores coisas demoram, filho."* Chefe: **o Guardião do Pacto**, o demônio que vendeu o veneno. Ao devorar o núcleo dele, o Parasita fica forte o bastante para fazer o que sempre quis: **subir com Dante para o Overworld**. |
+| 1. Ira | Obsidiana e lava | Dante aprende a sobreviver. O Parasita ensina a sugar. Chefe: **Satã, o Ferreiro de Brasa**, que forja as correntes dos condenados. *Mecânica: martela o chão e as ondas de lava viram paredes temporárias na arena.* No núcleo dele, Dante vê a primeira **memória roubada**: o Tio comprando o veneno de um demônio. |
+| 2. Gula | Carne e podridão | O Parasita fica com fome de verdade e Dante sente vontade de comer coisas que não deveria. Chefe: **Belzebu, a Mesa Posta**, o senhor das moscas. *Mecânica: um enxame que come os pedaços de corpo do chão antes de Dante sugar, então é uma corrida pela comida.* Ofélia aparece pela primeira vez, como um **eco**: uma voz no fundo do Inferno chamando "DANTE!". Ela e Horácio estão descendo. |
+| 3. Avareza | O Cassino do Inferno | Os demônios apostam almas. Dante descobre que o Tio **apostou a alma dos pais** com a banca para pagar o trono, e que eles estão presos como fichas. Chefe: **Mamom, o Crupiê**. *Mecânica: gira a roleta da arena, e cada número muda as regras da luta por 10 segundos.* Nasce aqui o órgão Estômago-Roleta. |
+| 4. Preguiça | Pântano de névoa | Dante quer desistir. O Parasita diz que ele pode ficar ali para sempre, quentinho. É o nível mais silencioso, sem música. Horácio aparece **de verdade**, ferido, e luta ao lado de Dante na arena especial. Chefe: **Belfegor, o Que Dorme**. *Mecânica: enquanto ele dorme, a névoa avança. Só dá para acordá-lo com ataques no ritmo do ronco.* |
+| 5. Inveja | Espelhos verdes | Os inimigos têm o rosto de Dante. O chefe, **Leviatã, o Reflexo**, é um Dante adulto, alto, com presas de verdade. *"É isso que você seria se ele não tivesse te jogado aqui."* *Mecânica: ele copia a build atual do jogador.* Ofélia chega. Ela vê os olhos de Dante mudando e fica com medo, só por um segundo. Dante percebe. |
+| 6. Luxúria | Vento rosa | Os ventos separam os três. Dante escuta a voz da mãe cantando e segue a música. É uma armadilha dos demônios. O chefe, **Asmodeu, a Canção**, canta com a voz dos outros. *Mecânica: o vento empurra Dante na direção da voz, e é preciso lutar contra o próprio movimento.* Quem o tira de lá é **Ofélia**, cantando a mesma canção: a Rainha tinha ensinado para ela também. |
+| 7. Soberba | O trono de gelo | O Tio construiu um trono no Inferno para o dia em que fosse cobrado. Lá Dante encontra **as fichas dos pais**. O Rei, como ficha, só consegue dizer uma frase: *"As melhores coisas demoram, filho."* Chefe: **Lúcifer, o Guardião do Pacto**, o demônio que vendeu o veneno. *Mecânica: lê em voz alta as cláusulas do pacto, e cada cláusula proíbe uma ação de Dante (sem dash, sem sucção, sem tiro) até ser quebrada.* Ao devorar o núcleo dele, o Parasita fica forte o bastante para fazer o que sempre quis: **subir com Dante para o Overworld**. |
 
 Aqui o jogo pergunta (no gameplay, pelos órgãos ou mutações que você escolheu; em história, com uma decisão): **o que Dante vai levar para cima?**
 
