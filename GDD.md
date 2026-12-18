@@ -18,6 +18,8 @@ matar → sugar sangue → subir de nível → escolher mutação no corpo → e
 
 ## 2. História (vingança: *Hamlet* + *O Conde de Monte Cristo*)
 
+> História completa, nível a nível e com os dois finais: [HISTORIA.md](HISTORIA.md).
+
 - **Dante** é o príncipe herdeiro dos vampiros, mas ainda é criança: só tem **presas de leite** e não consegue sugar sangue direito.
 - **O Tio** (nome a definir; sugestão: **Cláudio**, como em *Hamlet*) usurpa o trono, mata os pais de Dante e joga o menino no fundo do Inferno para morrer.
 - Para sobreviver, Dante faz um pacto com um **Demônio Parasita**, que vive dentro dele e funciona como o seu estômago. É o parasita que suga o sangue que as presas de leite não conseguem.
