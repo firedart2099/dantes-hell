@@ -23,13 +23,43 @@ Todo o resto sai dessa simetria:
 
 **Rei Aurélio e Rainha Selene.** Governavam a Corte da Noite com uma regra: *nenhum vampiro bebe de quem não quer*. O Rei ensinou Dante a atirar com o estilingue. A Rainha cantava para ele dormir no caixão.
 
-**Cláudio, o Tio.** Irmão mais novo do Rei. Elegante, sorridente e paciente. Acha que vampiros nasceram para reinar sobre os vivos, não para pedir licença. Fez um pacto com um demônio para conseguir o trono e depois traiu o pacto.
+**Cláudio, o Tio.** Irmão mais novo do Rei. Elegante, paciente e sempre três passos na frente. É o vilão do jogo e acredita, com motivo, que é o herói (veja a seção "Cláudio" abaixo).
 
-**O Hóspede (o Parasita).** Dante o chama de "Estômago". O demônio do pacto do Tio. Foi enganado: o Tio prometeu um corpo para ele subir ao Overworld e não cumpriu. Agora o Parasita quer duas coisas: vingança contra o Tio e **sair do Inferno**. Dante é o veículo perfeito. Fala com voz doce, chama Dante de "pequeno" e é o único que nunca o abandona. É mentor, mãe substituta e predador, tudo ao mesmo tempo (o Abade Faria de *Monte Cristo*, só que ao contrário).
+**O Hóspede (o Parasita).** Dante o chama de "Estômago". Um demônio faminto que acha que foi traído por Cláudio e que está usando Dante por conta própria. Não sabe que **Cláudio o escolheu justamente por essa fome**. O Hóspede quer vingança e **sair do Inferno**. Dante é o veículo perfeito. Fala com voz doce, chama Dante de "pequeno" e é o único que nunca o abandona. É mentor, mãe substituta e predador, tudo ao mesmo tempo (o Abade Faria de *Monte Cristo*, só que ao contrário).
 
 **Horácio.** Velho guarda-costas e mordomo do castelo, que criou Dante quando os pais estavam ocupados demais reinando. Silencioso, leal e com uma cicatriz de estaca no peito. Foi o único que não acreditou na versão do Tio.
 
 **Ofélia.** Filha de Horácio e melhor amiga de Dante desde que os dois tinham presas de leite. Corajosa, debochada e boa de mira (foi ela quem ensinou Dante a acertar morcegos com o estilingue). Na Rota do Demônio, ela é o coração partido do jogo.
+
+---
+
+## Cláudio: o vilão que tem razão
+
+> Modelo: Ozymandias (*Watchmen*). Motivo bom, plano melhor, e quando o herói chega o plano já foi executado.
+
+**A ferida.** A Corte da Noite existe para uma coisa que os vivos esqueceram: guardar o **Poço**. A cada cem anos, o Inferno sobe numa **Maré** de demônios, e os vampiros são a muralha entre ele e o mundo. Na última Maré, Cláudio era jovem e estava na muralha com a esposa, **Lívia**. Os vampiros estavam fracos, porque a regra do Rei Aurélio (*nenhum vampiro bebe de quem não quer*) os deixava famintos. Cláudio pediu ao irmão para liberar a caça só por uma noite. Aurélio disse não. Lívia morreu nos braços de Cláudio, na muralha.
+
+**A crença.** *"A bondade do meu irmão vai matar todo mundo. Vampiros e vivos."*
+
+**Ele tem um pouco de razão.** A muralha está mesmo caindo. A próxima Maré vem aí e a Corte não aguenta outra. A regra de Aurélio é bonita e custou vidas de verdade. O jogo nunca diz que ele está errado sobre isso. O erro é o método.
+
+**O plano (já executado quando o jogo começa).** Cláudio estudou o Inferno por cem anos e descobriu que a Maré tem dono: os **sete Príncipes Demônios**. Se os sete núcleos forem devorados, o Inferno fica sem dono e a Maré acaba para sempre. Nenhum vampiro sobrevive lá embaixo para fazer isso, mas um **meio-demônio de sangue real** sobreviveria.
+1. Ele procurou o demônio mais faminto do Inferno, o Hóspede, e deixou que ele acreditasse ter sido traído.
+2. Envenenou o irmão, porque Aurélio jamais aceitaria sacrificar o filho.
+3. Jogou Dante no Poço sabendo que o Hóspede o encontraria.
+4. Esperou. Cada chefe que Dante derrota é **um passo do plano de Cláudio**.
+5. O último passo: o Inferno só se fecha se um vampiro de sangue real **morrer lá embaixo**. É ele mesmo. Cláudio sabe que Dante vai voltar por vingança e arrastá-lo para o Poço. **Ele conta com isso.**
+
+**Ele é o espelho de Dante.** Os dois perderam a família por causa da escolha de outra pessoa. Os dois eram "o fraco" da família: Cláudio também nasceu com presas de leite e precisou ficar forte a qualquer custo. A Rota do Demônio é Dante virando Cláudio.
+
+**O que custa para ele.** Ele amava o irmão. Ainda guarda a faca com que Aurélio talhou o estilingue de Dante. E o plano termina com a própria morte. Na beira do Poço, antes de soltar o sobrinho, ele sussurra uma frase que o jogador só entende no fim: *"Me desculpa. Alguém tem que ser forte."*
+
+**Teste da frase única:** *"Se os vampiros não ficarem fortes, o Inferno engole o mundo, e a bondade do meu irmão ia deixar isso acontecer."* Dá para concordar em parte. Passa.
+
+### Como o jogo mostra, sem contar
+- **Memórias roubadas** nos núcleos dos chefes, uma por nível, montam a história de Cláudio aos poucos: a Maré, a muralha, Lívia, o "não" do Rei, os cem anos de estudo e o pacto. O jogador começa odiando Cláudio e termina entendendo.
+- **Páginas do diário** de Cláudio como fragmentos colecionáveis, escritas para Lívia.
+- **Ele vence:** o trono, o veneno, o exílio e cada passo da subida de Dante já eram dele. No Overworld, ele deixa Dante derrubar os três aliados de propósito: *"Eles sabiam demais. Obrigado por limpar a mesa."*
 
 ---
 
@@ -41,7 +71,7 @@ Todo o resto sai dessa simetria:
 4. Dante viu tudo de baixo da mesa. Viu o Tio sorrir.
 5. "Pobre menino", disse o Tio, levantando Dante pela gola. "Tão fraco. Não sobreviveria um dia sem os pais."
 6. Ele abriu o Poço. O calor subiu como um bafo.
-7. "Lá embaixo vampiros morrem, sabia? Rapidinho. Não vai doer muito."
+7. "Lá embaixo vampiros morrem, sabia?" A voz dele tremeu. Só um pouco. "Me desculpa. Alguém tem que ser forte."
 8. Dante caiu.
 9. *(close grotesco: o rosto do Tio, hiper-realista, sorrindo de cima do poço)*
 
@@ -65,13 +95,13 @@ A cada nível, o chefe é um **Príncipe Demônio**, um dos sete da tradição (
 
 | Nível | Pecado (sugestão) | O que acontece na história |
 |---|---|---|
-| 1. Ira | Obsidiana e lava | Dante aprende a sobreviver. O Parasita ensina a sugar. Chefe: **Satã, o Ferreiro de Brasa**, que forja as correntes dos condenados. *Mecânica: martela o chão e as ondas de lava viram paredes temporárias na arena.* No núcleo dele, Dante vê a primeira **memória roubada**: o Tio comprando o veneno de um demônio. |
+| 1. Ira | Obsidiana e lava | Dante aprende a sobreviver. O Parasita ensina a sugar. Chefe: **Satã, o Ferreiro de Brasa**, que forja as correntes dos condenados. *Mecânica: martela o chão e as ondas de lava viram paredes temporárias na arena.* No núcleo dele, Dante vê a primeira **memória roubada**: um vampiro jovem numa muralha em chamas, segurando uma mulher que não respira. Dante não reconhece o rosto. Ainda. |
 | 2. Gula | Carne e podridão | O Parasita fica com fome de verdade e Dante sente vontade de comer coisas que não deveria. Chefe: **Belzebu, a Mesa Posta**, o senhor das moscas. *Mecânica: um enxame que come os pedaços de corpo do chão antes de Dante sugar, então é uma corrida pela comida.* Ofélia aparece pela primeira vez, como um **eco**: uma voz no fundo do Inferno chamando "DANTE!". Ela e Horácio estão descendo. |
 | 3. Avareza | O Cassino do Inferno | Os demônios apostam almas. Dante descobre que o Tio **apostou a alma dos pais** com a banca para pagar o trono, e que eles estão presos como fichas. Chefe: **Mamom, o Crupiê**. *Mecânica: gira a roleta da arena, e cada número muda as regras da luta por 10 segundos.* Nasce aqui o órgão Estômago-Roleta. |
 | 4. Preguiça | Pântano de névoa | Dante quer desistir. O Parasita diz que ele pode ficar ali para sempre, quentinho. É o nível mais silencioso, sem música. Horácio aparece **de verdade**, ferido, e luta ao lado de Dante na arena especial. Chefe: **Belfegor, o Que Dorme**. *Mecânica: enquanto ele dorme, a névoa avança. Só dá para acordá-lo com ataques no ritmo do ronco.* |
 | 5. Inveja | Espelhos verdes | Os inimigos têm o rosto de Dante. O chefe, **Leviatã, o Reflexo**, é um Dante adulto, alto, com presas de verdade. *"É isso que você seria se ele não tivesse te jogado aqui."* *Mecânica: ele copia a build atual do jogador.* Ofélia chega. Ela vê os olhos de Dante mudando e fica com medo, só por um segundo. Dante percebe. |
 | 6. Luxúria | Vento rosa | Os ventos separam os três. Dante escuta a voz da mãe cantando e segue a música. É uma armadilha dos demônios. O chefe, **Asmodeu, a Canção**, canta com a voz dos outros. *Mecânica: o vento empurra Dante na direção da voz, e é preciso lutar contra o próprio movimento.* Quem o tira de lá é **Ofélia**, cantando a mesma canção: a Rainha tinha ensinado para ela também. |
-| 7. Soberba | O trono de gelo | O Tio construiu um trono no Inferno para o dia em que fosse cobrado. Lá Dante encontra **as fichas dos pais**. O Rei, como ficha, só consegue dizer uma frase: *"As melhores coisas demoram, filho."* Chefe: **Lúcifer, o Guardião do Pacto**, o demônio que vendeu o veneno. *Mecânica: lê em voz alta as cláusulas do pacto, e cada cláusula proíbe uma ação de Dante (sem dash, sem sucção, sem tiro) até ser quebrada.* Ao devorar o núcleo dele, o Parasita fica forte o bastante para fazer o que sempre quis: **subir com Dante para o Overworld**. |
+| 7. Soberba | O trono de gelo | O Tio construiu um trono no Inferno para o dia em que fosse cobrado. Lá Dante encontra **as fichas dos pais**. O Rei, como ficha, só consegue dizer uma frase: *"As melhores coisas demoram, filho."* Chefe: **Lúcifer, o Guardião do Pacto**, o demônio que vendeu o veneno. *Mecânica: lê em voz alta as cláusulas do pacto, e cada cláusula proíbe uma ação de Dante (sem dash, sem sucção, sem tiro) até ser quebrada.* Ao devorar o núcleo dele, o Parasita fica forte o bastante para fazer o que sempre quis: **subir com Dante para o Overworld**. Antes de morrer, Lúcifer ri: *"Você acha que está se vingando, menino? Você está trabalhando pra ele."* A última memória roubada mostra Cláudio, cem anos atrás, diante do trono de gelo, assinando o pacto com o nome de Dante. |
 
 Aqui o jogo pergunta (no gameplay, pelos órgãos ou mutações que você escolheu; em história, com uma decisão): **o que Dante vai levar para cima?**
 
@@ -86,7 +116,12 @@ A Corte da Noite está diferente. O Tio proibiu a regra do Rei: agora os vampiro
 - a **Conselheira**, que assinou o exílio
 - o **Capitão da Guarda**, que segurou a porta do Poço
 
-No grande baile, Dante tira o capuz. O Tio o reconhece e sorri, pela primeira vez com medo. Dante o agarra e **pula de volta no Poço, levando o Tio junto**: o único lugar onde um vampiro morre.
+No grande baile, Dante tira o capuz. O Tio não se assusta. Ele sorri, cansado, como quem viu uma peça chegar ao fim.
+
+> "Sete príncipes mortos. O Inferno sem dono. A Maré não vem mais, sobrinho. Você salvou o mundo. Eu só precisei matar o seu pai pra isso.
+> Falta um passo. Um vampiro de sangue real tem que morrer lá embaixo. Pode me arrastar. Eu vim de roupa de baile."
+
+Esse é o momento Ozymandias: **a vingança de Dante é a última peça do plano do vilão.** O jogo para de empurrar e pergunta: o que Dante faz com isso?
 
 ---
 
@@ -98,15 +133,16 @@ No grande baile, Dante tira o capuz. O Tio o reconhece e sorri, pela primeira ve
 - Antes de pular no Poço, ainda no Overworld, onde **demônio é mortal**, Dante e Ofélia fazem o que precisa ser feito. Horácio segura Dante. Ofélia segura a mão dele. Dante **arranca o Parasita** com as próprias mãos.
 - O Parasita não grita. Ele chora: *"Eu cuidei de você. Eu fui o único que ficou."* E é verdade. Isso dói mais que tudo.
 - Nesse momento, com o corpo livre, **as presas reais de Dante crescem**.
-- No Inferno, Dante enfrenta o Tio sozinho, como vampiro inteiro, frágil e mortal ali embaixo. É a luta mais difícil do jogo, e a mais limpa. O Tio cai.
-- Dante paga a banca do Cassino com a ficha do Tio e liberta as almas dos pais. A Rainha canta uma última vez.
-- Ele volta ao Overworld com Horácio e Ofélia e restaura a regra: *nenhum vampiro bebe de quem não quer*.
+- O Hóspede morre no Overworld, onde demônio é mortal, levando os sete núcleos junto. **O Inferno se fecha sem que ninguém precise morrer lá embaixo.** O plano de Cláudio estava certo no objetivo e errado no preço: havia outro caminho, e era o caminho lento.
+- Dante enfrenta o Tio no Overworld, como vampiro inteiro. É a luta mais difícil do jogo, e a mais limpa. Cláudio cai de joelhos e pede para ser arrastado ao Poço. Dante não arrasta: *"Você vai viver para sempre. E vai ver que o meu pai tinha razão."* Para um imortal, é a pior sentença.
+- Dante desce uma última vez com Horácio e Ofélia, paga a banca do Cassino e liberta as almas dos pais. A Rainha canta uma última vez.
+- Ele volta e restaura a regra: *nenhum vampiro bebe de quem não quer*. Mas agora a Corte guarda a muralha de verdade, porque Cláudio estava certo sobre uma coisa: alguém tem que vigiar o Poço.
 - **NG+:** no Overworld, Dante é imortal e protege a Corte. As hordas vêm de cima e o jogo segue infinito. Ele só cai quando você cair.
 
 ### Rota do Demônio: "Eu bebo por nós dois"
 *(o jogador abraçou as mutações)*
 
-- Dante pula no Poço com o Tio, ainda com o Parasita dentro. No Inferno ele é **imbatível**: rápido, forte e imortal. O Tio dura segundos. *(close grotesco: o Parasita saindo pela boca de Dante e engolindo a cabeça do Tio)*
+- Dante pula no Poço com o Tio, ainda com o Parasita dentro. No Inferno ele é **imbatível**: rápido, forte e imortal. O Tio não reage. Morre sorrindo e dizendo *"obrigado"*. **O plano de Cláudio se completa exatamente como ele quis.** *(close grotesco: o Parasita saindo pela boca de Dante e engolindo a cabeça do Tio)*
 - Mas o Parasita agora fala mais do que Dante. Ele já comeu sete núcleos e um rei. Ele quer o Overworld, e Dante é a porta.
 - Horácio e Ofélia descem atrás dele. Eles sabem que ali **morrem de verdade**, e descem mesmo assim.
 - **Chefe: Horácio.** Ele luta sem atacar a cabeça. *"Eu troquei suas fraldas de caixão, menino."*
